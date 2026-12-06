@@ -1,0 +1,50 @@
+{
+ "references": {
+  "advent-1": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Johann_Sebastian_Bach_-_Concerto_for_Two_Violins_in_D_minor_-_1._Vivace.ogg",
+   "label": "Advent Chamber Orchestra; David Parry and Roxana Pavel Goldstein, violins (2010)",
+   "license": "CC BY-SA 2.0",
+   "record": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Concerto_for_Two_Violins_in_D_minor_-_1._Vivace.ogg"
+  },
+  "advent-2": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Johann_Sebastian_Bach_-_Concerto_for_Two_Violins_in_D_minor_-_2._Largo_ma_non_tanto.ogg",
+   "label": "Advent Chamber Orchestra; David Parry and Roxana Pavel Goldstein, violins (2010)",
+   "license": "CC BY-SA 2.0",
+   "record": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Concerto_for_Two_Violins_in_D_minor_-_2._Largo_ma_non_tanto.ogg"
+  },
+  "advent-3": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Johann_Sebastian_Bach_-_Concerto_for_Two_Violins_in_D_minor_-_3._Allegro.ogg",
+   "label": "Advent Chamber Orchestra; David Parry and Roxana Pavel Goldstein, violins (2010)",
+   "license": "CC BY-SA 2.0",
+   "record": "https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_-_Concerto_for_Two_Violins_in_D_minor_-_3._Allegro.ogg"
+  },
+  "kim-meditation": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Meditation_from_Thais_-_Bomsori_Kim.opus",
+   "label": "Bomsori Kim, violin; Pallavi Mahidhara, piano (Premiere Performances of Hong Kong)",
+   "license": "CC BY 3.0",
+   "record": "https://commons.wikimedia.org/wiki/File:Meditation_from_Thais_-_Bomsori_Kim.opus"
+  },
+  "musopen-traumerei": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Robert_Schumann_-_scenes_from_childhood%2C_op._15_-_vii._dreaming.ogg",
+   "label": "Piano (Musopen)",
+   "license": "Public domain",
+   "record": "https://commons.wikimedia.org/wiki/File:Robert_Schumann_-_scenes_from_childhood,_op._15_-_vii._dreaming.ogg"
+  },
+  "rachmaninoff-unrestored": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Prelude_3_2_Rach_playing.ogg",
+   "label": "The same Diamond Disc, unrestored Commons transfer (not an independent pitch reference)",
+   "license": "Public domain",
+   "record": "https://commons.wikimedia.org/wiki/File:Prelude_3_2_Rach_playing.ogg"
+  }
+ },
+ "items": [
+  {"slug": "bach-1", "title": "Bach, Double Concerto, I. Vivace: Kreisler and Zimbalist, Victor 1915", "primary": "loc-11983", "key": "D minor", "adjust": [-90], "refs": ["advent-1"]},
+  {"slug": "bach-2", "title": "Bach, Double Concerto, II. Largo: Kreisler and Zimbalist, Victor 1915", "primary": "loc-11986", "key": "F major", "adjust": [-90], "refs": ["advent-2"]},
+  {"slug": "bach-3", "title": "Bach, Double Concerto, III. Allegro: Kreisler and Zimbalist, Victor 1915", "primary": "loc-11988", "key": "D minor", "adjust": [-87], "refs": ["advent-3"]},
+  {"slug": "spalding", "title": "Massenet, Méditation: Spalding, Amberol 1911 and its Blue Amberol reissue", "primary": "cyl-11206", "key": "D major", "adjust": [40], "others": ["cyl-1070"], "refs": ["kim-meditation"]},
+  {"slug": "kindler", "title": "Schumann, Träumerei: Kindler, Victor 1916", "primary": "loc-17733", "key": "F major", "adjust": [50, -50], "refs": ["musopen-traumerei"]},
+  {"slug": "kronold", "title": "Rubinstein, Melody in F: Kronold, 1905", "primary": "cyl-2855", "key": "F major", "adjust": [51, -49], "refs": []},
+  {"slug": "rachmaninoff", "title": "Rachmaninoff, Prelude in C♯ minor: the composer, Edison Diamond Disc 1919", "primary": "rachmaninoff-1919", "key": "C♯ minor", "adjust": [37], "refs": ["rachmaninoff-unrestored"]},
+  {"slug": "van-rooy", "title": "Wagner, O du mein holder Abendstern: van Rooy", "primary": "cyl-4583", "key": "G major", "adjust": [44], "refs": []}
+ ]
+}

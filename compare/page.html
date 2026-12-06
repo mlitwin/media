@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speed check (temporary)</title>
+<style>
+	:root { --bg: #fdfcf9; --fg: #222; --muted: #666; --line: #ddd; --accent: #8a4b1c; --on: #f3e6d8; }
+	@media (prefers-color-scheme: dark) {
+		:root { --bg: #1b1a18; --fg: #e8e4dc; --muted: #a09a90; --line: #3a3733; --accent: #e0a46a; --on: #3a2c20; }
+	}
+	body { background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, sans-serif; max-width: 52rem; margin: 0 auto; padding: 1rem; }
+	h1 { font-size: 1.4rem; }
+	h2 { font-size: 1.1rem; margin: 0 0 .25rem; }
+	section { border-top: 1px solid var(--line); padding: 1rem 0; }
+	.muted, .measures { color: var(--muted); font-size: .9rem; }
+	.measures { margin: .25rem 0 .5rem; padding-left: 1.2rem; }
+	.tracks { display: flex; flex-direction: column; gap: .3rem; margin: .5rem 0; }
+	.tracks button { text-align: left; background: none; color: inherit; border: 1px solid var(--line); border-radius: 4px; padding: .35rem .6rem; font: inherit; cursor: pointer; }
+	.tracks button[aria-pressed="true"] { background: var(--on); border-color: var(--accent); }
+	.tracks small { color: var(--muted); }
+	.controls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+	.controls input[type=range] { flex: 1 1 12rem; accent-color: var(--accent); }
+	.controls button, .controls select { font: inherit; }
+	.time { font-variant-numeric: tabular-nums; min-width: 6.5rem; }
+	a { color: var(--accent); }
+	kbd { border: 1px solid var(--line); border-radius: 3px; padding: 0 .3em; font-size: .85em; }
+</style>
+</head>
+<body>
+<h1>Speed check (temporary, not published)</h1>
+<p class="muted">
+	Each recording: the published transfer, the same transfer resampled (speed and pitch together, as a
+	slower or faster machine would play it), and where one exists a modern reference time-stretched to the
+	old recording's tempo with its pitch kept. Switching tracks keeps your place in the music.
+	The drone sounds the written tonic and fifth at A440 or A435 (the period's pitch).
+	Keys: <kbd>space</kbd> play/pause, <kbd>1</kbd>–<kbd>9</kbd> switch track in the last section used.
+</p>
+<p class="muted">
+	"Measured" is the recording's pitch relative to that track, from aligning the two (all twelve
+	transpositions tried). Positive: the old transfer sounds sharp of it. "Tempo" is reference seconds per
+	second of the old recording. "Margin" is how much worse the second-best transposition aligned (1.0 = no
+	better than chance; above about 1.1 is clear).
+</p>
+<main id="items"></main>
+<script type="module">
+const { items } = await (await fetch("data.json")).json();
+const main = document.getElementById("items");
+let ctx, drone, current;
+
+function interp(x, xs, ys) {
+	if (x <= xs[0]) return ys[0] + (x - xs[0]);
+	const n = xs.length - 1;
+	if (x >= xs[n]) return ys[n] + (x - xs[n]);
+	let lo = 0, hi = n;
+	while (hi - lo > 1) { const m = (lo + hi) >> 1; (xs[m] <= x ? (lo = m) : (hi = m)); }
+	const f = xs[hi] === xs[lo] ? 0 : (x - xs[lo]) / (xs[hi] - xs[lo]);
+	return ys[lo] + f * (ys[hi] - ys[lo]);
+}
+// Primary time t <-> this track's time u.
+const toTrack = (map, t) => !map ? t : map.linear ? t * map.linear : interp(t, map.t, map.u);
+const toPrimary = (map, u) => !map ? u : map.linear ? u / map.linear : interp(u, map.u, map.t);
+const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
+
+function stopDrone() { if (drone) { drone.forEach((o) => o.stop()); drone = null; } }
+function startDrone(item, a) {
+	ctx ??= new AudioContext();
+	stopDrone();
+	let f = a * 2 ** ((item.tonic - 9) / 12);
+	while (f < 110) f *= 2;
+	while (f >= 220) f /= 2;
+	const gain = ctx.createGain();
+	gain.gain.value = 0.05;
+	gain.connect(ctx.destination);
+	drone = [f, 1.5 * f, 2 * f].map((hz) => {
+		const o = ctx.createOscillator();
+		o.type = "triangle";
+		o.frequency.value = hz;
+		o.connect(gain);
+		o.start();
+		return o;
+	});
+}
+
+for (const item of items) {
+	const sec = document.createElement("section");
+	sec.id = item.slug;
+	const measures = item.measures.map((m) =>
+		`<li>Against ${m.against}: measured ${m.cents > 0 ? "+" : ""}${m.cents} cents, tempo ${m.tempo}, margin ${m.margin}${m.ref_tuning !== undefined ? ` (reference tuning ${m.ref_tuning > 0 ? "+" : ""}${m.ref_tuning} cents from A440)` : ""}</li>`).join("");
+	sec.innerHTML = `<h2>${item.title}</h2>
+		<div class="muted">Written key ${item.key}. Transfer's tuning grid: ${item.tuning > 0 ? "+" : ""}${item.tuning} cents from A440.</div>
+		${measures ? `<ul class="measures">${measures}</ul>` : ""}
+		<div class="tracks">${item.tracks.map((tr, i) => `<button type="button" aria-pressed="${i === 0}" data-i="${i}">${i + 1}. ${tr.label}${tr.license ? ` <small>· <a href="${tr.record}" target="_blank" rel="noopener">${tr.license}</a></small>` : ""}</button>`).join("")}</div>
+		<div class="controls">
+			<button type="button" class="play">Play</button>
+			<input type="range" min="0" max="1" step="0.1" value="0" aria-label="Position">
+			<span class="time">0:00</span>
+			<label><input type="checkbox" class="drone"> Drone</label>
+			<select class="pitch" aria-label="Drone pitch"><option value="440">A440</option><option value="435">A435</option></select>
+		</div>`;
+	main.append(sec);
+
+	const players = item.tracks.map((tr) => { const a = new Audio(tr.file); a.preload = "auto"; return a; });
+	const state = { item, players, active: 0, sec };
+	const range = sec.querySelector("input[type=range]");
+	const time = sec.querySelector(".time");
+	const play = sec.querySelector(".play");
+	const primaryTime = () => toPrimary(item.tracks[state.active].map, players[state.active].currentTime);
+
+	players[0].addEventListener("loadedmetadata", () => { range.max = players[0].duration; });
+	players.forEach((p, i) => p.addEventListener("timeupdate", () => {
+		if (i !== state.active) return;
+		const t = primaryTime();
+		range.value = t;
+		time.textContent = fmt(Math.max(t, 0));
+	}));
+
+	state.select = (i) => {
+		const t = primaryTime();
+		const playing = !players[state.active].paused;
+		players[state.active].pause();
+		state.active = i;
+		players[i].currentTime = Math.max(0, toTrack(item.tracks[i].map, t));
+		if (playing) players[i].play();
+		sec.querySelectorAll(".tracks button").forEach((b, j) => b.setAttribute("aria-pressed", String(j === i)));
+		current = state;
+	};
+	state.toggle = () => {
+		const p = players[state.active];
+		if (p.paused) {
+			if (current && current !== state) current.players.forEach((x) => x.pause());
+			p.play();
+		} else p.pause();
+		current = state;
+	};
+	players.forEach((p) => {
+		p.addEventListener("play", () => { play.textContent = "Pause"; });
+		p.addEventListener("pause", () => { play.textContent = "Play"; });
+	});
+	sec.querySelectorAll(".tracks button").forEach((b) => b.addEventListener("click", (e) => {
+		if (e.target.closest("a")) return;
+		state.select(+b.dataset.i);
+	}));
+	play.addEventListener("click", state.toggle);
+	range.addEventListener("input", () => {
+		players[state.active].currentTime = Math.max(0, toTrack(item.tracks[state.active].map, +range.value));
+		current = state;
+	});
+	const droneBox = sec.querySelector(".drone"), pitch = sec.querySelector(".pitch");
+	const updateDrone = () => {
+		document.querySelectorAll(".drone").forEach((d) => { if (d !== droneBox) d.checked = false; });
+		droneBox.checked ? startDrone(item, +pitch.value) : stopDrone();
+	};
+	droneBox.addEventListener("change", updateDrone);
+	pitch.addEventListener("change", () => { if (droneBox.checked) updateDrone(); });
+	sec.addEventListener("pointerdown", () => { current = state; });
+}
+
+document.addEventListener("keydown", (e) => {
+	if (!current || e.target.matches("input, select")) return;
+	if (e.key === " ") { e.preventDefault(); current.toggle(); }
+	const n = Number(e.key);
+	if (n >= 1 && n <= current.players.length) current.select(n - 1);
+});
+</script>
+</body>
+</html>
