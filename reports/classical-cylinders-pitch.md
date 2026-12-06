@@ -68,11 +68,12 @@ Shift is trusted only where the key-profile and final-chord estimates agree.
 | cyl-9123 | G minor | A♭ major | +1 | +1 | -25 | +75 | 0.73 | speed? |
 | cyl-9982 | A major | B♭ major | +1 | +1 | +3 | +103 | 0.44 | transposed? |
 | ed-2394a | D major | D major | +0 | +0 | -17 | -17 | 0.85 | ok |
-| ed-3762b | D major | D major | +0 | +0 | +8 | +8 | 0.93 | ok |
+| ed-3762b | D major | D major | +0 | +0 | +6 | +6 | 0.94 | ok |
 | ed-4521a | D minor | C major | -2 | -2 | +5 | -195 | 0.73 | transposed? |
 | ed-5747a | F major | C major | -5 | +0 | +17 | -483 | 0.79 | key unclear |
 | ed-5747b | F major | C major | -5 | +4 | +27 | -473 | 0.83 | key unclear |
 | ed-5747h | F major | C major | -5 | +0 | -34 | -534 | 0.8 | key unclear |
+| ed-5748b | A major | A major | +0 | +0 | +18 | +18 | 0.9 | ok |
 | ed-5748h | A major | C♯ minor | +0 | +0 | -39 | -39 | 0.61 | speed? |
 | ed-6289a | C major | A minor | +0 | +0 | +5 | +5 | 0.81 | ok |
 | grieg-1903 | D major | A major | -5 | +0 | -19 | -519 | 0.4 | key unclear |
@@ -151,8 +152,9 @@ Same performance when the local speed ratio is steady (spread < 0.01).
 | cyl-2274 | loc-750563 | Parlow Nocturne cylinder vs Columbia disc, 1912 | 5.146 | 0.697 | no |  | -43 | 244.4 / 239.5 |
 | cyl-2855 | cyl-17365 | Kronold Melody in F 1905 vs 1910 | 40.484 | 0.027 | no |  | -69 | 124.8 / 123.1 |
 | cyl-0592 | ed-5747a | Spalding Melody in F: Blue Amberol 28285 vs disc take A (DAHR: cylinder is take A) | 1.012 | 0.005 | yes | -20 | -23 | 192.3 / 193.9 |
-| ed-5747a | ed-5747b | Spalding Melody in F: takes A and B, same day | 1.001 | 0.034 | no | -2 | +10 | 193.9 / 194.0 |
+| ed-5747a | ed-5747b | Spalding Melody in F: takes A and B, same day | 1.001 | 0.03 | no | -2 | +10 | 193.9 / 194.0 |
 | ed-5747a | ed-5747h | Spalding Melody in F: 1917 vs 1925 remake | 1.038 | 0.11 | no | -64 | -51 | 193.9 / 200.0 |
 | cyl-4043 | ed-4521a | Couturier Serenade: Blue Amberol 2945 (take C) vs disc take A, same day | 1.011 | 0.008 | yes | -19 | -24 | 251.6 / 250.2 |
-| cyl-1089 | ed-6289a | Belov Air: Blue Amberol 4010 (take H, 1919) vs disc take A (1918) | 1.025 | 0.073 | no | -43 | +0 | 255.8 / 258.5 |
-| cyl-1070 | ed-2394a | Spalding Meditation 1911/12 vs 1913 disc (control: different) | 0.978 | 0.11 | no | +38 | -22 | 273.9 / 263.4 |
+| cyl-1089 | ed-6289a | Belov Air: Blue Amberol 4010 (take H, 1919) vs disc take A (1918) | 1.032 | 0.067 | no | -54 | +0 | 255.8 / 258.5 |
+| cyl-1070 | ed-2394a | Spalding Meditation 1911/12 vs 1913 disc (control: different) | 0.979 | 0.114 | no | +36 | -22 | 273.9 / 263.4 |
+| ed-5748b | ed-5748h | Spalding Spring Song: 1917 take B vs 1925 remake | 1.04 | 0.057 | no | -68 | -57 | 167.1 / 169.4 |

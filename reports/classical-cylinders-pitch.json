@@ -874,15 +874,15 @@
   {
    "id": "ed-3762b",
    "seconds": 241.9,
-   "tuning_cents": 8,
+   "tuning_cents": 6,
    "sounds": "D major",
    "written": "D major",
    "shift": 0,
    "final_shift": 0,
    "agreed": true,
-   "fit": 0.93,
-   "fit_unshifted": 0.93,
-   "deviation_cents": 8
+   "fit": 0.94,
+   "fit_unshifted": 0.94,
+   "deviation_cents": 6
   },
   {
    "id": "ed-4521a",
@@ -935,6 +935,19 @@
    "fit": 0.8,
    "fit_unshifted": 0.64,
    "deviation_cents": -534
+  },
+  {
+   "id": "ed-5748b",
+   "seconds": 167.1,
+   "tuning_cents": 18,
+   "sounds": "A major",
+   "written": "A major",
+   "shift": 0,
+   "final_shift": 0,
+   "agreed": true,
+   "fit": 0.9,
+   "fit_unshifted": 0.9,
+   "deviation_cents": 18
   },
   {
    "id": "ed-5748h",
@@ -2018,7 +2031,7 @@
    "b": "ed-5747b",
    "note": "Spalding Melody in F: takes A and B, same day",
    "speed_ratio": 1.001,
-   "ratio_spread": 0.034,
+   "ratio_spread": 0.03,
    "same_performance": false,
    "predicted_cents": -2,
    "tuning_diff_cents": 10,
@@ -2059,10 +2072,10 @@
    "a": "cyl-1089",
    "b": "ed-6289a",
    "note": "Belov Air: Blue Amberol 4010 (take H, 1919) vs disc take A (1918)",
-   "speed_ratio": 1.025,
-   "ratio_spread": 0.073,
+   "speed_ratio": 1.032,
+   "ratio_spread": 0.067,
    "same_performance": false,
-   "predicted_cents": -43,
+   "predicted_cents": -54,
    "tuning_diff_cents": 0,
    "seconds": [
     255.8,
@@ -2073,14 +2086,28 @@
    "a": "cyl-1070",
    "b": "ed-2394a",
    "note": "Spalding Meditation 1911/12 vs 1913 disc (control: different)",
-   "speed_ratio": 0.978,
-   "ratio_spread": 0.11,
+   "speed_ratio": 0.979,
+   "ratio_spread": 0.114,
    "same_performance": false,
-   "predicted_cents": 38,
+   "predicted_cents": 36,
    "tuning_diff_cents": -22,
    "seconds": [
     273.9,
     263.4
+   ]
+  },
+  {
+   "a": "ed-5748b",
+   "b": "ed-5748h",
+   "note": "Spalding Spring Song: 1917 take B vs 1925 remake",
+   "speed_ratio": 1.04,
+   "ratio_spread": 0.057,
+   "same_performance": false,
+   "predicted_cents": -68,
+   "tuning_diff_cents": -57,
+   "seconds": [
+    167.1,
+    169.4
    ]
   }
  ]
