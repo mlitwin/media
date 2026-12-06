@@ -6,5 +6,6 @@
  "loc-17733": {"cents": 50, "reason": "Halfway between E and F; raised to the written key, F. Checked by ear against a drone."},
  "cyl-2855": {"cents": 51, "reason": "Halfway between E and F; raised to the written key, F. Checked by ear against a drone."},
  "rachmaninoff-1919": {"cents": 37, "reason": "37 cents flat of C-sharp minor at A440 (about A431). Checked by ear against a drone."},
- "cyl-4583": {"cents": 44, "reason": "44 cents flat of G major at A440 (about A429). Checked by ear against a drone."}
+ "cyl-4583": {"cents": 44, "reason": "44 cents flat of G major at A440 (about A429). Checked by ear against a drone."},
+ "battistini-1902": {"cents": 95, "reason": "Sounds A-flat +5 cents against the written G; Battistini's discography (MusicWeb review of the complete recordings) gives the transposition as a tone up, to A, so the transfer (digitized at 75 rpm) is about 95 cents slow. Adopted from measurement and the discography, not checked by ear."}
 }

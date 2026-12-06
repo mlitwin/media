@@ -1,6 +1,19 @@
 {
  "recordings": [
   {
+   "id": "battistini-1902",
+   "seconds": 202.7,
+   "tuning_cents": 5,
+   "sounds": "A♭ major",
+   "written": "G major",
+   "shift": 1,
+   "final_shift": 1,
+   "agreed": true,
+   "fit": 0.61,
+   "fit_unshifted": -0.07,
+   "deviation_cents": 105
+  },
+  {
    "id": "brahms-1889",
    "seconds": 56.9,
    "tuning_cents": 31,
@@ -12,6 +25,25 @@
    "fit": 0.44,
    "fit_unshifted": 0.23,
    "deviation_cents": -469
+  },
+  {
+   "id": "caruso-1902",
+   "seconds": 157.9,
+   "tuning_cents": 24,
+   "sounds": "C♯ minor",
+   "written": "B♭ major",
+   "shift": -1,
+   "final_shift": 4,
+   "agreed": false,
+   "fit": 0.45,
+   "fit_unshifted": -0.28,
+   "deviation_cents": -76
+  },
+  {
+   "id": "caruso-leoncavallo-1904",
+   "seconds": 125.9,
+   "tuning_cents": -49,
+   "sounds": "C♯ minor"
   },
   {
    "id": "cyl-0065",
@@ -825,6 +857,122 @@
    "fit": 0.44,
    "fit_unshifted": -0.34,
    "deviation_cents": 103
+  },
+  {
+   "id": "ed-2394a",
+   "seconds": 263.4,
+   "tuning_cents": -17,
+   "sounds": "D major",
+   "written": "D major",
+   "shift": 0,
+   "final_shift": 0,
+   "agreed": true,
+   "fit": 0.85,
+   "fit_unshifted": 0.85,
+   "deviation_cents": -17
+  },
+  {
+   "id": "ed-3762b",
+   "seconds": 241.9,
+   "tuning_cents": 8,
+   "sounds": "D major",
+   "written": "D major",
+   "shift": 0,
+   "final_shift": 0,
+   "agreed": true,
+   "fit": 0.93,
+   "fit_unshifted": 0.93,
+   "deviation_cents": 8
+  },
+  {
+   "id": "ed-4521a",
+   "seconds": 250.2,
+   "tuning_cents": 5,
+   "sounds": "C major",
+   "written": "D minor",
+   "shift": -2,
+   "final_shift": -2,
+   "agreed": true,
+   "fit": 0.73,
+   "fit_unshifted": 0.08,
+   "deviation_cents": -195
+  },
+  {
+   "id": "ed-5747a",
+   "seconds": 193.9,
+   "tuning_cents": 17,
+   "sounds": "C major",
+   "written": "F major",
+   "shift": -5,
+   "final_shift": 0,
+   "agreed": false,
+   "fit": 0.79,
+   "fit_unshifted": 0.77,
+   "deviation_cents": -483
+  },
+  {
+   "id": "ed-5747b",
+   "seconds": 194.0,
+   "tuning_cents": 27,
+   "sounds": "C major",
+   "written": "F major",
+   "shift": -5,
+   "final_shift": 4,
+   "agreed": false,
+   "fit": 0.83,
+   "fit_unshifted": 0.76,
+   "deviation_cents": -473
+  },
+  {
+   "id": "ed-5747h",
+   "seconds": 200.0,
+   "tuning_cents": -34,
+   "sounds": "C major",
+   "written": "F major",
+   "shift": -5,
+   "final_shift": 0,
+   "agreed": false,
+   "fit": 0.8,
+   "fit_unshifted": 0.64,
+   "deviation_cents": -534
+  },
+  {
+   "id": "ed-5748h",
+   "seconds": 169.4,
+   "tuning_cents": -39,
+   "sounds": "C♯ minor",
+   "written": "A major",
+   "shift": 0,
+   "final_shift": 0,
+   "agreed": true,
+   "fit": 0.61,
+   "fit_unshifted": 0.61,
+   "deviation_cents": -39
+  },
+  {
+   "id": "ed-6289a",
+   "seconds": 258.5,
+   "tuning_cents": 5,
+   "sounds": "A minor",
+   "written": "C major",
+   "shift": 0,
+   "final_shift": 0,
+   "agreed": true,
+   "fit": 0.81,
+   "fit_unshifted": 0.81,
+   "deviation_cents": 5
+  },
+  {
+   "id": "garden-1904-cheveux",
+   "seconds": 103.0,
+   "tuning_cents": 4,
+   "sounds": "G major"
+  },
+  {
+   "id": "garden-1904-pleure",
+   "seconds": 132.4,
+   "tuning_cents": 5,
+   "sounds": "A♭ major"
   },
   {
    "id": "grieg-1903",
@@ -1647,6 +1795,12 @@
    "deviation_cents": -547
   },
   {
+   "id": "moreschi-1904",
+   "seconds": 193.0,
+   "tuning_cents": -18,
+   "sounds": "G major"
+  },
+  {
    "id": "nikisch-1906",
    "seconds": 174.8,
    "tuning_cents": 9,
@@ -1843,6 +1997,90 @@
    "seconds": [
     124.8,
     123.1
+   ]
+  },
+  {
+   "a": "cyl-0592",
+   "b": "ed-5747a",
+   "note": "Spalding Melody in F: Blue Amberol 28285 vs disc take A (DAHR: cylinder is take A)",
+   "speed_ratio": 1.012,
+   "ratio_spread": 0.005,
+   "same_performance": true,
+   "predicted_cents": -20,
+   "tuning_diff_cents": -23,
+   "seconds": [
+    192.3,
+    193.9
+   ]
+  },
+  {
+   "a": "ed-5747a",
+   "b": "ed-5747b",
+   "note": "Spalding Melody in F: takes A and B, same day",
+   "speed_ratio": 1.001,
+   "ratio_spread": 0.034,
+   "same_performance": false,
+   "predicted_cents": -2,
+   "tuning_diff_cents": 10,
+   "seconds": [
+    193.9,
+    194.0
+   ]
+  },
+  {
+   "a": "ed-5747a",
+   "b": "ed-5747h",
+   "note": "Spalding Melody in F: 1917 vs 1925 remake",
+   "speed_ratio": 1.038,
+   "ratio_spread": 0.11,
+   "same_performance": false,
+   "predicted_cents": -64,
+   "tuning_diff_cents": -51,
+   "seconds": [
+    193.9,
+    200.0
+   ]
+  },
+  {
+   "a": "cyl-4043",
+   "b": "ed-4521a",
+   "note": "Couturier Serenade: Blue Amberol 2945 (take C) vs disc take A, same day",
+   "speed_ratio": 1.011,
+   "ratio_spread": 0.008,
+   "same_performance": true,
+   "predicted_cents": -19,
+   "tuning_diff_cents": -24,
+   "seconds": [
+    251.6,
+    250.2
+   ]
+  },
+  {
+   "a": "cyl-1089",
+   "b": "ed-6289a",
+   "note": "Belov Air: Blue Amberol 4010 (take H, 1919) vs disc take A (1918)",
+   "speed_ratio": 1.025,
+   "ratio_spread": 0.073,
+   "same_performance": false,
+   "predicted_cents": -43,
+   "tuning_diff_cents": 0,
+   "seconds": [
+    255.8,
+    258.5
+   ]
+  },
+  {
+   "a": "cyl-1070",
+   "b": "ed-2394a",
+   "note": "Spalding Meditation 1911/12 vs 1913 disc (control: different)",
+   "speed_ratio": 0.978,
+   "ratio_spread": 0.11,
+   "same_performance": false,
+   "predicted_cents": 38,
+   "tuning_diff_cents": -22,
+   "seconds": [
+    273.9,
+    263.4
    ]
   }
  ]

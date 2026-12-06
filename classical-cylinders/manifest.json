@@ -1,5 +1,23 @@
 [
  {
+  "id": "battistini-1902",
+  "file": "battistini-1902.m4a",
+  "source": "https://archive.org/download/78_odumeinholderabendstern_003_02/Odumeinholder%20Abendstern%20-%20Mattia%20Battistini%20-%20Richard%20Wagner.mp3",
+  "record": "https://archive.org/details/78_odumeinholderabendstern_003_02",
+  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
+  "original_sha256": "578d1b49e502d5e97b2c1e5a6ef91584b0a77bb59023a6259a88dad1391bb680",
+  "processing": "speed +5.6% (+95 cents), mono, -8.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -14.82,
+  "input_true_peak": -0.36,
+  "gain_db": -8.18,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1570104,
+  "speed_cents": 95,
+  "speed_ratio": 1.05641,
+  "speed_reason": "Sounds A-flat +5 cents against the written G; Battistini's discography (MusicWeb review of the complete recordings) gives the transposition as a tone up, to A, so the transfer (digitized at 75 rpm) is about 95 cents slow. Adopted from measurement and the discography, not checked by ear."
+ },
+ {
   "id": "brahms-1889",
   "file": "brahms-1889.m4a",
   "source": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Brahms_-_Hungarian_Dance_No._1_%28performed_by_the_composer%29.oga",
@@ -13,6 +31,36 @@
   "limited_db": 0,
   "output_lufs_est": -23.0,
   "bytes": 469791
+ },
+ {
+  "id": "caruso-1902",
+  "file": "caruso-1902.m4a",
+  "source": "https://archive.org/download/78_celesteaida_136_12/Celeste%20Aida%20-%20Enrico%20Caruso%20-%20Giuseppe%20Verdi%20-%20Salvatore%20Cottone.mp3",
+  "record": "https://archive.org/details/78_celesteaida_136_12",
+  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
+  "original_sha256": "e4c00a84b18289859b24db95f0a870a360cbc9761cbb956572e93db3674e8c3f",
+  "processing": "mono, -4.0 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -18.98,
+  "input_true_peak": 0.0,
+  "gain_db": -4.02,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1291907
+ },
+ {
+  "id": "caruso-leoncavallo-1904",
+  "file": "caruso-leoncavallo-1904.m4a",
+  "source": "https://archive.org/download/78_mattinata_137_04/Mattinata%20-%20Enrico%20Caruso%20-%20Ruggiero%20Leoncavallo%20-%20Ruggiero%20Leoncavallo.mp3",
+  "record": "https://archive.org/details/78_mattinata_137_04",
+  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
+  "original_sha256": "d93c744b12247076533df46a98afb048f0d395591b17137f2390626a97a6ab2a",
+  "processing": "mono, -3.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -19.16,
+  "input_true_peak": 0.04,
+  "gain_db": -3.84,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1030785
  },
  {
   "id": "cyl-0065",
@@ -1057,6 +1105,36 @@
   "limited_db": 6.0,
   "output_lufs_est": -34.9,
   "bytes": 1332728
+ },
+ {
+  "id": "garden-1904-cheveux",
+  "file": "garden-1904-cheveux.m4a",
+  "source": "https://archive.org/download/78_meslongscheveux_010_14/Meslongscheveux%20-%20Mary%20Garden%20-%20Claude%20Debussy%20-%20Claude%20Debussy.mp3",
+  "record": "https://archive.org/details/78_meslongscheveux_010_14",
+  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
+  "original_sha256": "28743f28853be4d26b841d65348cd3d85a46c3f81baaa6d689ccf3459d4ca11a",
+  "processing": "mono, +0.6 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -23.58,
+  "input_true_peak": -0.48,
+  "gain_db": 0.58,
+  "limited_db": 2.1,
+  "output_lufs_est": -23.0,
+  "bytes": 843680
+ },
+ {
+  "id": "garden-1904-pleure",
+  "file": "garden-1904-pleure.m4a",
+  "source": "https://archive.org/download/78_ilpleuredansmacouer_318_15/Ilpleuredansmacouer%20-%20Mary%20Garden%20-%20Debussy%20-%20Debussy.mp3",
+  "record": "https://archive.org/details/78_ilpleuredansmacouer_318_15",
+  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
+  "original_sha256": "ce9a361192bc56424a55ac3bf69d089f2f283674cbdcf7f44dad22545fbb0b86",
+  "processing": "mono, -3.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -19.75,
+  "input_true_peak": 0.82,
+  "gain_db": -3.25,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1083926
  },
  {
   "id": "grieg-1903",
@@ -2104,6 +2182,21 @@
   "limited_db": 6.0,
   "output_lufs_est": -23.37,
   "bytes": 1660968
+ },
+ {
+  "id": "moreschi-1904",
+  "file": "moreschi-1904.m4a",
+  "source": "https://archive.org/download/78_avemaria_320_07/Ave%20Maria%20-%20Alessandro%20Moreschi%20-%20Charles%20Gounod.mp3",
+  "record": "https://archive.org/details/78_avemaria_320_07",
+  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
+  "original_sha256": "b47296ce11fdff7c6a9ffd36434adfa07949fe3876a5c010dd3e2bc965b1827b",
+  "processing": "mono, -2.4 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -20.58,
+  "input_true_peak": 0.23,
+  "gain_db": -2.42,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1579185
  },
  {
   "id": "nikisch-1906",

@@ -125,6 +125,9 @@ orig = pathlib.Path("originals") / collection
 results, chromas, pairs = {}, {}, []
 
 for fid, e in ({} if "--report" in sys.argv else sources).items():
+	if not (orig / e.get("original", "")).is_file():
+		print(fid, "original missing; skipped", flush=True)
+		continue
 	y = load(orig / e["original"])
 	tuning, chroma = analyze(y)
 	chromas[fid] = chroma

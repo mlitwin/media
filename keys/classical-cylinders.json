@@ -119,7 +119,18 @@
   "cyl-4583": "G major",
   "cyl-3401": "G major",
   "cyl-3004": "G major",
-  "loc-118924": "G major"
+  "loc-118924": "G major",
+  "ed-2394a": "D major",
+  "ed-3762b": "D major",
+  "ed-4521a": "D minor",
+  "ed-5747a": "F major",
+  "ed-5747b": "F major",
+  "ed-5747h": "F major",
+  "ed-5748h": "A major",
+  "ed-6289a": "C major",
+  "caruso-1902": "B♭ major",
+  "battistini-1902": "G major",
+  "ed-5748b": "A major"
  },
  "pairs": [
   [
@@ -156,6 +167,41 @@
    "cyl-2855",
    "cyl-17365",
    "Kronold Melody in F 1905 vs 1910"
+  ],
+  [
+   "cyl-0592",
+   "ed-5747a",
+   "Spalding Melody in F: Blue Amberol 28285 vs disc take A (DAHR: cylinder is take A)"
+  ],
+  [
+   "ed-5747a",
+   "ed-5747b",
+   "Spalding Melody in F: takes A and B, same day"
+  ],
+  [
+   "ed-5747a",
+   "ed-5747h",
+   "Spalding Melody in F: 1917 vs 1925 remake"
+  ],
+  [
+   "cyl-4043",
+   "ed-4521a",
+   "Couturier Serenade: Blue Amberol 2945 (take C) vs disc take A, same day"
+  ],
+  [
+   "cyl-1089",
+   "ed-6289a",
+   "Belov Air: Blue Amberol 4010 (take H, 1919) vs disc take A (1918)"
+  ],
+  [
+   "cyl-1070",
+   "ed-2394a",
+   "Spalding Meditation 1911/12 vs 1913 disc (control: different)"
+  ],
+  [
+   "ed-5748b",
+   "ed-5748h",
+   "Spalding Spring Song: 1917 take B vs 1925 remake"
   ]
  ]
 }

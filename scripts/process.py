@@ -18,6 +18,8 @@ For each original in originals/<collection>/ writes <collection>/<id>.m4a:
   scripts/speed_compare.py) and recorded with its reason;
 - encoded as AAC at BITRATE (AudioToolbox when available).
 Measurements go to <collection>/manifest.json with each file's source and license.
+Sources listed with "copy": false play from their source: any old copy and manifest entry
+for them is removed.
 """
 import json
 import pathlib
@@ -60,6 +62,11 @@ def measure(path):
 
 
 for fid, e in sources.items():
+	if not e.get("copy", True):
+		if manifest.pop(fid, None):
+			(outdir / f"{fid}.m4a").unlink(missing_ok=True)
+			print(fid, "not copied; removed")
+		continue
 	if only and fid not in only:
 		continue
 	src = pathlib.Path("originals") / collection / e["original"]

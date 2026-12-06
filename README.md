@@ -24,6 +24,13 @@ Files keep the license of their source, listed per file in `manifest.json`:
 - **Library of Congress National Jukebox:** recorded 1925 or earlier; public domain in the US.
 - **National Park Service, Thomas Edison NHP:** public domain.
 - **Wikimedia Commons:** public domain; see each file page.
+- **Internet Archive 78rpm collections** (Gramophone & Typewriter, 1902–04): public domain.
+
+Where no license is stated for a transfer (UCSB's Edison Diamond Discs via DAHR or the Internet
+Archive's `edison-recordings` mirror; DogintheManger's restorations), the post marks the figure
+`data-no-copy` and plays it from its source. Those recordings are still listed in `sources/` with
+`"copy": false`, fetched and pitch-checked, but not published here. DAHR refuses scripted
+downloads: fetch its originals in a browser and place them in `originals/` by id.
 
 ## Workflow
 
