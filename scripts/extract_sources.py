@@ -5,7 +5,7 @@ Usage: python3 -I scripts/extract_sources.py <post-dir> <collection>
 Reads every index.html under <post-dir>, finds each
 <figure class="recording" id="..."> and writes sources/<collection>.json:
 one entry per recording id with the original URL to fetch, the record page
-(the caption's link) and the license. Sources already pointing at /media/ are
+(the caption's link) and the license. Sources already pointing at antoninus.org/media/ are
 our own copies and are skipped, so this can be rerun after the post switches.
 """
 import json
@@ -27,7 +27,7 @@ for page in sorted(post.rglob("index.html")):
 	html = page.read_text()
 	for m in re.finditer(r'<figure class="recording"[^>]*\bid="([^"]+)"[^>]*>(.*?)</figure>', html, re.S):
 		fid, body = m.groups()
-		srcs = [s for s in re.findall(r'<source src="([^"]+)"', body) if not s.startswith("/media/")]
+		srcs = [s for s in re.findall(r'<source src="([^"]+)"', body) if "antoninus.org/media/" not in s]
 		# Commons: prefer the uploaded original over the MP3 transcode.
 		originals = [s for s in srcs if "/transcoded/" not in s]
 		url = originals[0] if "upload.wikimedia.org" in srcs[0] and originals else srcs[0]
