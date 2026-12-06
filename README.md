@@ -39,10 +39,12 @@ python3 -I scripts/process.py <collection> [id ...]              # <collection>/
   players and records each one's original URL, record page and license.
 - `fetch.py` downloads each original once and records its sha256 and size.
   Originals are not committed.
-- `process.py` writes mono AAC (64 kbps, AudioToolbox encoder when available)
-  normalized to −18 LUFS integrated loudness, two-pass `loudnorm` with linear
-  gain where possible, so recordings from different archives play at matching
-  levels. Input loudness and peak are kept in the manifest.
+- `process.py` writes mono AAC (64 kbps, AudioToolbox encoder when available),
+  moved by one fixed gain to −23 LUFS integrated loudness (EBU R128) so
+  recordings from different archives play at matching levels. A fast limiter
+  catches click peaks, capped at 6 dB; a file that would need more gets less
+  gain. Nothing else changes: no noise reduction, no pitch correction. Input
+  loudness, peak, gain and limiting are kept in the manifest.
 
 ```
 uv run scripts/pitch_check.py <collection> [--report]            # reports/<collection>-pitch.*
