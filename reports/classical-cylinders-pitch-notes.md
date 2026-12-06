@@ -57,7 +57,13 @@ Shifts the two methods agree on but that are musically unlikely: Casals's
 Sarabande "in D minor" (loc-751266), the Fifth Symphony's third movement in D
 minor (loc-22219), and the noisy Asbury Park home recording (cyl-9982).
 
-## Not done
+## Corrected
 
-No speed corrections are applied to the published copies. A correction should
-follow a listening check, and would be recorded per file in `manifest.json`.
+`scripts/speed_compare.py` then aligned the flagged recordings with modern
+references where free ones exist (Advent Chamber Orchestra for the Bach, Bomsori
+Kim for the Méditation): the Bach sides measure +81 to +83 cents against a
+reference at A440, and Spalding's Cylinder 11206 −41 cents. The Träumerei
+alignment against solo piano failed. Every resampled version was checked by ear
+and found right, and the corrections in `speed/classical-cylinders.json` are
+applied to the published copies: the Bach sides, Cylinder 11206, Kindler,
+Kronold (both raised to the written F), Rachmaninoff and van Rooy.

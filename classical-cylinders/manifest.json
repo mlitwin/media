@@ -276,13 +276,16 @@
   "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990036522670203776",
   "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
   "original_sha256": "2b6655f7235cca17ddba63889f9649569cc909a350c59ec1c52f6fe145882519",
-  "processing": "mono, +14.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "processing": "speed +2.3% (+40 cents), mono, +14.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
   "input_lufs": -37.17,
   "input_true_peak": -15.95,
   "gain_db": 14.17,
   "limited_db": 0.22,
   "output_lufs_est": -23.0,
-  "bytes": 2269566
+  "bytes": 2217624,
+  "speed_cents": 40,
+  "speed_ratio": 1.02337,
+  "speed_reason": "41 cents flat of a modern reference (Bomsori Kim) and 45 flat of the same performance on its Blue Amberol reissue (cyl-1070): transfer about 2.3% slow. Checked by ear."
  },
  {
   "id": "cyl-12980",
@@ -576,13 +579,16 @@
   "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025583410203776",
   "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
   "original_sha256": "ce80ed910786274c3e96dfb2c4a971854e79810460c227d0e5413f696fafaa26",
-  "processing": "mono, -0.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "processing": "speed +3.0% (+51 cents), mono, -0.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
   "input_lufs": -22.25,
   "input_true_peak": 0.4,
   "gain_db": -0.75,
   "limited_db": 1.65,
   "output_lufs_est": -23.0,
-  "bytes": 1021739
+  "bytes": 992137,
+  "speed_cents": 51,
+  "speed_ratio": 1.0299,
+  "speed_reason": "Halfway between E and F; raised to the written key, F. Checked by ear against a drone."
  },
  {
   "id": "cyl-2886",
@@ -771,13 +777,16 @@
   "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990026097840203776",
   "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
   "original_sha256": "0df2efaa57f1ef61124a160a4896889731fab9ff08ebb2ffc37f7a3336e6b619",
-  "processing": "mono, -5.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "processing": "speed +2.6% (+44 cents), mono, -5.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
   "input_lufs": -17.33,
   "input_true_peak": 0.37,
   "gain_db": -5.67,
   "limited_db": 0,
   "output_lufs_est": -23.0,
-  "bytes": 1080766
+  "bytes": 1053804,
+  "speed_cents": 44,
+  "speed_ratio": 1.02574,
+  "speed_reason": "44 cents flat of G major at A440 (about A429). Checked by ear against a drone."
  },
  {
   "id": "cyl-4958",
@@ -1116,13 +1125,16 @@
   "record": "https://www.loc.gov/item/jukebox-11983/",
   "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
   "original_sha256": "8abb7c9014344632709e9f315f10b9488baf191109c14ea50b38116c777e40a4",
-  "processing": "mono, +0.3 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "processing": "speed -5.1% (-90 cents), mono, +0.3 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
   "input_lufs": -23.3,
   "input_true_peak": -4.14,
   "gain_db": 0.3,
   "limited_db": 0,
   "output_lufs_est": -23.0,
-  "bytes": 1761814
+  "bytes": 1855669,
+  "speed_cents": -90,
+  "speed_ratio": 0.94934,
+  "speed_reason": "All three sides of the Kreisler-Zimbalist Double Concerto sound 81-83 cents sharp of a modern reference (Advent Chamber Orchestra, A440): transfer about 5% fast. Checked by ear."
  },
  {
   "id": "loc-11986",
@@ -1131,13 +1143,16 @@
   "record": "https://www.loc.gov/item/jukebox-11986/",
   "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
   "original_sha256": "7361217609f86e20b71fb9d1bde3b96f1506001777914fd4531ad775f890282f",
-  "processing": "mono, +1.1 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "processing": "speed -5.1% (-90 cents), mono, +1.1 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
   "input_lufs": -24.06,
   "input_true_peak": -5.77,
   "gain_db": 1.06,
   "limited_db": 0,
   "output_lufs_est": -23.0,
-  "bytes": 2350938
+  "bytes": 2476191,
+  "speed_cents": -90,
+  "speed_ratio": 0.94934,
+  "speed_reason": "As loc-11983."
  },
  {
   "id": "loc-11988",
@@ -1146,13 +1161,16 @@
   "record": "https://www.loc.gov/item/jukebox-11988/",
   "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
   "original_sha256": "b0d54ff5e6568e1cfc9fdd74cf51bb1c0fd2610fe7623d7c9052a3062967c4d4",
-  "processing": "mono, +0.4 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "processing": "speed -4.9% (-87 cents), mono, +0.4 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
   "input_lufs": -23.45,
   "input_true_peak": -4.04,
   "gain_db": 0.45,
   "limited_db": 0,
   "output_lufs_est": -23.0,
-  "bytes": 2256095
+  "bytes": 2372393,
+  "speed_cents": -87,
+  "speed_ratio": 0.95099,
+  "speed_reason": "As loc-11983."
  },
  {
   "id": "loc-119910",
@@ -1536,13 +1554,16 @@
   "record": "https://www.loc.gov/item/jukebox-17733/",
   "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
   "original_sha256": "f68e0c5eee7811383d470bcb50b0e774703b9221e41e46781e8abafeac3fd955",
-  "processing": "mono, +1.5 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "processing": "speed +2.9% (+50 cents), mono, +1.5 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
   "input_lufs": -24.46,
   "input_true_peak": -2.51,
   "gain_db": 1.46,
   "limited_db": 0.95,
   "output_lufs_est": -23.0,
-  "bytes": 1417127
+  "bytes": 1376898,
+  "speed_cents": 50,
+  "speed_ratio": 1.0293,
+  "speed_reason": "Halfway between E and F; raised to the written key, F. Checked by ear against a drone."
  },
  {
   "id": "loc-17764",
@@ -2256,13 +2277,16 @@
   "record": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_performs_Rachmaninoff%27s_Prelude_in_C_sharp_minor,_Op._3.ogg",
   "license": "Public domain (Wikimedia Commons; see the file page)",
   "original_sha256": "da41cc1e5c42ec5f84dd83dfd06da235bcbd766949c63c342390ab01c3697f10",
-  "processing": "mono, -6.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "processing": "speed +2.2% (+37 cents), mono, -6.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
   "input_lufs": -16.18,
   "input_true_peak": 1.78,
   "gain_db": -6.82,
   "limited_db": 0,
   "output_lufs_est": -23.0,
-  "bytes": 1864395
+  "bytes": 1824901,
+  "speed_cents": 37,
+  "speed_ratio": 1.0216,
+  "speed_reason": "37 cents flat of C-sharp minor at A440 (about A431). Checked by ear against a drone."
  },
  {
   "id": "tamagno-1903",

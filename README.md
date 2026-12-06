@@ -43,8 +43,10 @@ python3 -I scripts/process.py <collection> [id ...]              # <collection>/
   moved by one fixed gain to −23 LUFS integrated loudness (EBU R128) so
   recordings from different archives play at matching levels. A fast limiter
   catches click peaks, capped at 6 dB; a file that would need more gets less
-  gain. Nothing else changes: no noise reduction, no pitch correction. Input
-  loudness, peak, gain and limiting are kept in the manifest.
+  gain. Recordings listed in `speed/<collection>.json` are resampled to correct
+  the transfer speed (speed and pitch together), each with its reason. Nothing
+  else changes: no noise reduction. Input loudness, peak, gain, limiting and any
+  speed correction are kept in the manifest.
 
 ```
 uv run scripts/pitch_check.py <collection> [--report]            # reports/<collection>-pitch.*
@@ -55,6 +57,15 @@ uv run scripts/pitch_check.py <collection> [--report]            # reports/<coll
   reissues by aligning the two recordings. It needs librosa; `uv run`
   installs it from the script's inline metadata. Findings are in
   `reports/<collection>-pitch-notes.md`.
+
+```
+uv run scripts/speed_compare.py <collection> <out-dir>          # a local listening page
+```
+
+- `speed_compare.py` aligns flagged recordings with modern references listed in
+  `compare/<collection>.json`, measures the pitch difference, and writes
+  resampled versions, tempo-matched references and a page that switches between
+  them at the same point in the music, for checking corrections by ear.
 
 In the post, each player lists the copy here first and the original URL as a
 fallback `<source>`.

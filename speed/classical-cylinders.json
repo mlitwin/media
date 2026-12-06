@@ -1,0 +1,10 @@
+{
+ "loc-11983": {"cents": -90, "reason": "All three sides of the Kreisler-Zimbalist Double Concerto sound 81-83 cents sharp of a modern reference (Advent Chamber Orchestra, A440): transfer about 5% fast. Checked by ear."},
+ "loc-11986": {"cents": -90, "reason": "As loc-11983."},
+ "loc-11988": {"cents": -87, "reason": "As loc-11983."},
+ "cyl-11206": {"cents": 40, "reason": "41 cents flat of a modern reference (Bomsori Kim) and 45 flat of the same performance on its Blue Amberol reissue (cyl-1070): transfer about 2.3% slow. Checked by ear."},
+ "loc-17733": {"cents": 50, "reason": "Halfway between E and F; raised to the written key, F. Checked by ear against a drone."},
+ "cyl-2855": {"cents": 51, "reason": "Halfway between E and F; raised to the written key, F. Checked by ear against a drone."},
+ "rachmaninoff-1919": {"cents": 37, "reason": "37 cents flat of C-sharp minor at A440 (about A431). Checked by ear against a drone."},
+ "cyl-4583": {"cents": 44, "reason": "44 cents flat of G major at A440 (about A429). Checked by ear against a drone."}
+}
