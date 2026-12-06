@@ -44,5 +44,15 @@ python3 -I scripts/process.py <collection> [id ...]              # <collection>/
   gain where possible, so recordings from different archives play at matching
   levels. Input loudness and peak are kept in the manifest.
 
+```
+uv run scripts/pitch_check.py <collection> [--report]            # reports/<collection>-pitch.*
+```
+
+- `pitch_check.py` measures each original's tuning against A440 and its key
+  against the written key in `keys/<collection>.json`, and tests suspected
+  reissues by aligning the two recordings. It needs librosa; `uv run`
+  installs it from the script's inline metadata. Findings are in
+  `reports/<collection>-pitch-notes.md`.
+
 In the post, each player lists the copy here first and the original URL as a
 fallback `<source>`.
