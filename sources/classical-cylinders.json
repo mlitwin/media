@@ -1133,17 +1133,6 @@
   "bytes": 2851987
  },
  {
-  "id": "loc-1790029",
-  "page": "salon",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a1276_01_38474_01/ucsb_col_a1276_01_38474_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-1790029/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "copy": true,
-  "original": "loc-1790029.mp3",
-  "sha256": "20ffc6afbc0dd26588567f8e63f894b3fa1b48b40a1c38e4e36dca3a50fb1b17",
-  "bytes": 4887658
- },
- {
   "id": "loc-187866",
   "page": "bach-beethoven-brahms",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17973_01_b17116_01/dlc_victor_17973_01_b17116_01.mp3",

@@ -1524,21 +1524,6 @@
   "bytes": 1457735
  },
  {
-  "id": "loc-1790029",
-  "file": "loc-1790029.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a1276_01_38474_01/ucsb_col_a1276_01_38474_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-1790029/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "20ffc6afbc0dd26588567f8e63f894b3fa1b48b40a1c38e4e36dca3a50fb1b17",
-  "processing": "mono, -0.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -22.3,
-  "input_true_peak": 3.02,
-  "gain_db": -0.7,
-  "limited_db": 4.32,
-  "output_lufs_est": -23.0,
-  "bytes": 1249000
- },
- {
   "id": "loc-187866",
   "file": "loc-187866.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17973_01_b17116_01/dlc_victor_17973_01_b17116_01.mp3",
