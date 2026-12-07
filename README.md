@@ -12,6 +12,9 @@ saying where every file came from, its license, and how it was processed.
 
 - `classical-cylinders/`: recordings for the post
   [Classical Music: Cylinders and Early Discs](https://antoninus.org/blog/classical-music-cylinders-and-early-discs/).
+- `portraits/`: small head-and-shoulders photographs of performers (160×200 JPEG),
+  cropped from public domain photographs on Wikimedia Commons. `manifest.json`
+  gives each one's Commons page, author, date, credit, license and crop.
 
 ## Licenses
 
@@ -73,6 +76,18 @@ uv run scripts/speed_compare.py <collection> <out-dir>          # a local listen
   `compare/<collection>.json`, measures the pitch difference, and writes
   resampled versions, tempo-matched references and a page that switches between
   them at the same point in the music, for checking corrections by ear.
+
+```
+uv run scripts/portraits.py [id ...]                            # portraits/*.jpg + manifest.json
+```
+
+- `portraits.py` reads `sources/portraits.json` (id, name, page link, Commons
+  file), fetches a 1200px rendering of each file into `originals/portraits/`,
+  finds the face with OpenCV's frontal-face detector and crops 4:5 head and
+  shoulders around it. An entry's `"crop"` (`[x, y, w, h]` as fractions) or
+  `"crop": "full"` overrides the detector, for photographs where it finds
+  wallpaper instead. Check `originals/portraits/contact.jpg`, a sheet of every
+  crop, after a run.
 
 In the post, each player lists the copy here first and the original URL as a
 fallback `<source>`.

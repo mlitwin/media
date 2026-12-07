@@ -1,0 +1,429 @@
+[
+ {
+  "id": "spalding",
+  "name": "Albert Spalding",
+  "link": "https://en.wikipedia.org/wiki/Albert_Spalding_(violinist)",
+  "file": "Albert Spalding (August 15, 1888 – May 26, 1953) in 1915.jpg"
+ },
+ {
+  "id": "forte",
+  "name": "Carmen Forté",
+  "link": "https://www.wikidata.org/wiki/Q114050516",
+  "file": "Carmen Forté.jpg",
+  "crop": [
+   0.25,
+   0.12,
+   0.62,
+   0.5
+  ]
+ },
+ {
+  "id": "powell",
+  "name": "Maud Powell",
+  "link": "https://en.wikipedia.org/wiki/Maud_Powell",
+  "file": "Maud Powell.jpg"
+ },
+ {
+  "id": "kreisler",
+  "name": "Fritz Kreisler",
+  "link": "https://en.wikipedia.org/wiki/Fritz_Kreisler",
+  "file": "Kreisler.jpg"
+ },
+ {
+  "id": "zimbalist",
+  "name": "Efrem Zimbalist",
+  "link": "https://en.wikipedia.org/wiki/Efrem_Zimbalist",
+  "file": "Ephram Zimbalist LCCN2014686100.jpg"
+ },
+ {
+  "id": "parlow",
+  "name": "Kathleen Parlow",
+  "link": "https://en.wikipedia.org/wiki/Kathleen_Parlow",
+  "file": "KathleenParlow1905.jpg"
+ },
+ {
+  "id": "casals",
+  "name": "Pablo Casals",
+  "link": "https://en.wikipedia.org/wiki/Pablo_Casals",
+  "file": "Pablocasals (cropped 3x4).jpg"
+ },
+ {
+  "id": "elman",
+  "name": "Mischa Elman",
+  "link": "https://en.wikipedia.org/wiki/Mischa_Elman",
+  "file": "Mischa Elman LCCN2014682767.jpg"
+ },
+ {
+  "id": "wendling",
+  "name": "Karl Wendling",
+  "link": "https://en.wikipedia.org/wiki/Karl_Wendling",
+  "file": "Karl Wendling, 1912.jpg"
+ },
+ {
+  "id": "tollefsen-trio",
+  "name": "The Tollefsen Trio",
+  "link": "",
+  "file": "Tollefsen Trio.png",
+  "crop": "full"
+ },
+ {
+  "id": "willeke",
+  "name": "Willem Willeke",
+  "link": "https://de.wikipedia.org/wiki/Willem_Willeke",
+  "file": "W. Willeke LCCN2014710477.jpg"
+ },
+ {
+  "id": "czerwonky",
+  "name": "Richard Czerwonky",
+  "link": "",
+  "file": "Richard Czerwonky, Violinist - DPLA - 2e713a42595232e1602db7f444df85b7.jpg",
+  "crop": [
+   0.33,
+   0.03,
+   0.42,
+   0.33
+  ]
+ },
+ {
+  "id": "marechal",
+  "name": "Maurice Maréchal",
+  "link": "https://en.wikipedia.org/wiki/Maurice_Mar%C3%A9chal",
+  "file": "Maurice Maréchal in Tokyo.jpg"
+ },
+ {
+  "id": "patti",
+  "name": "Adelina Patti",
+  "link": "https://en.wikipedia.org/wiki/Adelina_Patti",
+  "file": "Adelina Patti portrait (11063797055) (cropped).jpg"
+ },
+ {
+  "id": "moreschi",
+  "name": "Alessandro Moreschi",
+  "link": "https://en.wikipedia.org/wiki/Alessandro_Moreschi",
+  "file": "Alessandro Moreschi 1900 ca.jpg"
+ },
+ {
+  "id": "grunfeld",
+  "name": "Alfred Grünfeld",
+  "link": "https://en.wikipedia.org/wiki/Alfred_Gr%C3%BCnfeld",
+  "file": "Alfred Grünfeld Austrian pianist 1906.jpg"
+ },
+ {
+  "id": "paoli",
+  "name": "Antonio Paoli",
+  "link": "https://en.wikipedia.org/wiki/Antonio_Paoli",
+  "file": "Antonio Paoli, tenor operístico puertorriqueño nacido en Barrio Cuarto, Ponce, Puerto Rico.jpg"
+ },
+ {
+  "id": "nikisch",
+  "name": "Arthur Nikisch",
+  "link": "https://en.wikipedia.org/wiki/Arthur_Nikisch",
+  "file": "Arthur Nikisch LCCN2014712922 (cropped).jpg",
+  "crop": [
+   0,
+   0.05,
+   1,
+   0.7
+  ]
+ },
+ {
+  "id": "sullivan",
+  "name": "Arthur Sullivan",
+  "link": "https://en.wikipedia.org/wiki/Arthur_Sullivan",
+  "file": "Arthur Sullivan 1898cr.jpg"
+ },
+ {
+  "id": "grieg",
+  "name": "Edvard Grieg",
+  "link": "https://en.wikipedia.org/wiki/Edvard_Grieg",
+  "file": "(Edvard Grieg portrait) (3470673354).jpg"
+ },
+ {
+  "id": "moor",
+  "name": "Emánuel Moór",
+  "link": "https://en.wikipedia.org/wiki/Em%C3%A1nuel_Mo%C3%B3r",
+  "file": "Moór Emánuel zeneszerző.jpg"
+ },
+ {
+  "id": "caruso",
+  "name": "Enrico Caruso",
+  "link": "https://en.wikipedia.org/wiki/Enrico_Caruso",
+  "file": "Enrico Caruso tenor.jpg"
+ },
+ {
+  "id": "leoncavallo",
+  "name": "Ruggero Leoncavallo",
+  "link": "https://en.wikipedia.org/wiki/Ruggero_Leoncavallo",
+  "file": "Ruggiero leoncavallo.jpg"
+ },
+ {
+  "id": "tamagno",
+  "name": "Francesco Tamagno",
+  "link": "https://en.wikipedia.org/wiki/Francesco_Tamagno",
+  "file": "Francesco Tamagno by Gian- from it.wiki.jpg"
+ },
+ {
+  "id": "brahms",
+  "name": "Johannes Brahms",
+  "link": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+  "file": "JohannesBrahms.jpg"
+ },
+ {
+  "id": "wullner",
+  "name": "Franz Wüllner",
+  "link": "https://en.wikipedia.org/wiki/Franz_W%C3%BCllner",
+  "file": "Franz Wüllner.jpg"
+ },
+ {
+  "id": "garden",
+  "name": "Mary Garden",
+  "link": "https://en.wikipedia.org/wiki/Mary_Garden",
+  "file": "Mary Garden 2.jpg"
+ },
+ {
+  "id": "debussy",
+  "name": "Claude Debussy",
+  "link": "https://en.wikipedia.org/wiki/Claude_Debussy",
+  "file": "Claude Debussy by Atelier Nadar.jpg"
+ },
+ {
+  "id": "neitzel",
+  "name": "Otto Neitzel",
+  "link": "https://en.wikipedia.org/wiki/Otto_Neitzel",
+  "file": "Otto Neitzel.jpg"
+ },
+ {
+  "id": "rachmaninoff",
+  "name": "Sergei Rachmaninoff",
+  "link": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff",
+  "file": "Sergei Rachmaninoff LOC 30160 cropped.jpg"
+ },
+ {
+  "id": "arndt",
+  "name": "Felix Arndt",
+  "link": "https://en.wikipedia.org/wiki/Felix_Arndt",
+  "file": "Felix Arndt Portrait.jpg"
+ },
+ {
+  "id": "barrere",
+  "name": "Georges Barrère",
+  "link": "https://en.wikipedia.org/wiki/Georges_Barr%C3%A8re",
+  "file": "Georges Barrère 01.jpg"
+ },
+ {
+  "id": "kindler",
+  "name": "Hans Kindler",
+  "link": "https://en.wikipedia.org/wiki/Hans_Kindler",
+  "file": "JohannesKindler.jpg"
+ },
+ {
+  "id": "kronold",
+  "name": "Hans Kronold",
+  "link": "https://en.wikipedia.org/wiki/Hans_Kronold",
+  "file": "Hans Kronold Photo 2.png"
+ },
+ {
+  "id": "godowsky",
+  "name": "Leopold Godowsky",
+  "link": "https://en.wikipedia.org/wiki/Leopold_Godowsky",
+  "file": "LeopoldGodowsky55.jpg"
+ },
+ {
+  "id": "pilzer",
+  "name": "Maximilian Pilzer",
+  "link": "https://en.wikipedia.org/wiki/Maximilian_Pilzer",
+  "file": "Maximilian Pilzer (IMSO pp09).jpg"
+ },
+ {
+  "id": "gardner",
+  "name": "Samuel Gardner",
+  "link": "https://en.wikipedia.org/wiki/Samuel_Gardner",
+  "file": "S. Gardner LOC 24323723999.jpg",
+  "crop": [
+   0.55,
+   0.25,
+   0.25,
+   0.5
+  ]
+ },
+ {
+  "id": "van-rooy",
+  "name": "Anton van Rooy",
+  "link": "https://en.wikipedia.org/wiki/Anton_van_Rooy",
+  "file": "Anton van Rooy as The Wanderer in Siegfried 1906 - Aimé Dupont.jpg"
+ },
+ {
+  "id": "mantia",
+  "name": "Simone Mantia",
+  "link": "https://en.wikipedia.org/wiki/Simone_Mantia",
+  "file": "Simone Mantia.jpg"
+ },
+ {
+  "id": "dalmaine",
+  "name": "Charles D'Almaine",
+  "link": "https://en.wikipedia.org/wiki/Charles_D%27Almaine",
+  "file": "Charles D'Almaine.jpg"
+ },
+ {
+  "id": "hager",
+  "name": "Frederick W. Hager",
+  "link": "https://en.wikipedia.org/wiki/Frederick_W._Hager",
+  "file": "Frederick W. Hager.jpg"
+ },
+ {
+  "id": "destinn",
+  "name": "Emmy Destinn",
+  "link": "https://en.wikipedia.org/wiki/Emmy_Destinn",
+  "file": "Ema Destinová 1904.jpg"
+ },
+ {
+  "id": "zenatello",
+  "name": "Giovanni Zenatello",
+  "link": "https://en.wikipedia.org/wiki/Giovanni_Zenatello",
+  "file": "Giovanni Zenatello circa 1910.jpg"
+ },
+ {
+  "id": "alda",
+  "name": "Frances Alda",
+  "link": "https://en.wikipedia.org/wiki/Frances_Alda",
+  "file": "Frances Alda 1909.jpg",
+  "crop": [
+   0.35,
+   0.08,
+   0.38,
+   0.35
+  ]
+ },
+ {
+  "id": "constantino",
+  "name": "Florencio Constantino",
+  "link": "https://en.wikipedia.org/wiki/Florencio_Constantino",
+  "file": "Florencio Constantino, Bain Collection.jpg"
+ },
+ {
+  "id": "lassalle",
+  "name": "Jean Lassalle",
+  "link": "https://fr.wikipedia.org/wiki/Jean_Lassalle_(baryton)",
+  "file": "Jean Lassalle Paris-Artiste mai 1884.jpg"
+ },
+ {
+  "id": "slezak",
+  "name": "Leo Slezak",
+  "link": "https://en.wikipedia.org/wiki/Leo_Slezak",
+  "file": "Leo Slezak (-1911).jpg"
+ },
+ {
+  "id": "battistini",
+  "name": "Mattia Battistini",
+  "link": "https://en.wikipedia.org/wiki/Mattia_Battistini",
+  "file": "Battistini M.jpg"
+ },
+ {
+  "id": "chalmers",
+  "name": "Thomas Chalmers",
+  "link": "https://en.wikipedia.org/wiki/Thomas_Hardie_Chalmers",
+  "file": "Thomas Chalmers 1.jpg"
+ },
+ {
+  "id": "salvi",
+  "name": "Alberto Salvi",
+  "link": "",
+  "file": "Salvi LCCN2014713429.jpg"
+ },
+ {
+  "id": "heinemann",
+  "name": "Alexander Heinemann",
+  "link": "https://en.wikipedia.org/wiki/Alexander_Heinemann",
+  "file": "Heinemann, Alexander.jpg"
+ },
+ {
+  "id": "hambourg",
+  "name": "Boris Hambourg",
+  "link": "https://en.wikipedia.org/wiki/Boris_Hambourg",
+  "file": "Boris Hambourg with cello (I0014515).jpg"
+ },
+ {
+  "id": "breeskin",
+  "name": "Elias Breeskin",
+  "link": "https://en.wikipedia.org/wiki/Elias_Breeskin",
+  "file": "Breeskin LCCN2014712139.jpg"
+ },
+ {
+  "id": "couturier",
+  "name": "Ernst Albert Couturier",
+  "link": "https://en.wikipedia.org/wiki/E._A._Couturier",
+  "file": "EA Couturier 1909.jpg"
+ },
+ {
+  "id": "evan-williams",
+  "name": "Evan Williams",
+  "link": "https://en.wikipedia.org/wiki/Evan_Williams_(tenor)",
+  "file": "Harry Evan Williams facing forward circa 1917.jpg"
+ },
+ {
+  "id": "crawford",
+  "name": "Jesse Crawford",
+  "link": "https://en.wikipedia.org/wiki/Jesse_Crawford",
+  "file": "Jesse Crawford LCCN2014711565.jpg"
+ },
+ {
+  "id": "hofmann",
+  "name": "Josef Hofmann",
+  "link": "https://en.wikipedia.org/wiki/Josef_Hofmann",
+  "file": "Josef Hofman 03.jpg"
+ },
+ {
+  "id": "bernard",
+  "name": "Mike Bernard",
+  "link": "https://en.wikipedia.org/wiki/Mike_Bernard_(musician)",
+  "file": "Ragtime Pianist Mike Bernard Portrait.gif"
+ },
+ {
+  "id": "reimers",
+  "name": "Paul Reimers",
+  "link": "https://www.wikidata.org/wiki/Q40813535",
+  "file": "Paul Reimers LCCN2014715310.jpg"
+ },
+ {
+  "id": "pryor",
+  "name": "Arthur Pryor",
+  "link": "https://en.wikipedia.org/wiki/Arthur_Pryor",
+  "file": "Arthur Pryor (cropped).jpg"
+ },
+ {
+  "id": "herbert",
+  "name": "Victor Herbert",
+  "link": "https://en.wikipedia.org/wiki/Victor_Herbert",
+  "file": "Victor Herbert.jpg"
+ },
+ {
+  "id": "pasternack",
+  "name": "Josef Pasternack",
+  "link": "https://en.wikipedia.org/wiki/Josef_Pasternack",
+  "file": "Josef Pasternack.jpg"
+ },
+ {
+  "id": "bourdon",
+  "name": "Rosario Bourdon",
+  "link": "https://en.wikipedia.org/wiki/Rosario_Bourdon",
+  "file": "RosarioBourdonPortrait.jpg"
+ },
+ {
+  "id": "stransky",
+  "name": "Josef Stransky",
+  "link": "https://en.wikipedia.org/wiki/Josef_Str%C3%A1nsk%C3%BD",
+  "file": "Jos. Stransky LCCN2014686067.jpg"
+ },
+ {
+  "id": "la-forge",
+  "name": "Frank La Forge",
+  "link": "https://en.wikipedia.org/wiki/Frank_La_Forge",
+  "file": "Frank La Forge in 1916.jpg"
+ },
+ {
+  "id": "mcclellan",
+  "name": "John J. McClellan",
+  "link": "https://en.wikipedia.org/wiki/John_J._McClellan",
+  "file": "John J. McClellan.jpg"
+ }
+]

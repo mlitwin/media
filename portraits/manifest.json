@@ -1,0 +1,1388 @@
+{
+ "alda": {
+  "name": "Frances Alda",
+  "link": "https://en.wikipedia.org/wiki/Frances_Alda",
+  "file": "Frances Alda 1909.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frances_Alda_1909.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service",
+  "date": "1909date QS:P571,+1909-00-00T00:00:00Z/9",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID cph.3c03586.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   423,
+   128,
+   872,
+   689
+  ],
+  "source_size": [
+   1200,
+   1603
+  ],
+  "output": "alda.jpg"
+ },
+ "arndt": {
+  "name": "Felix Arndt",
+  "link": "https://en.wikipedia.org/wiki/Felix_Arndt",
+  "file": "Felix Arndt Portrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Felix_Arndt_Portrait.jpg",
+  "license": "Public domain",
+  "author": "Ragtimedorianhenry2010 Arndt",
+  "date": "between 1910 and 1918date QS:P,+1910-00-00T00:00:00Z/8,P1319,+1910-00-00T00:00:00Z/9,P1326,+1918-00-00T00:00:00Z/9",
+  "credit": "http://victor.library.ucsb.edu/index.php/talent/detail/807/Arndt_Felix_instrumentalist_piano",
+  "crop": [
+   0,
+   0,
+   126,
+   157
+  ],
+  "source_size": [
+   126,
+   172
+  ],
+  "output": "arndt.jpg"
+ },
+ "barrere": {
+  "name": "Georges Barrère",
+  "link": "https://en.wikipedia.org/wiki/Georges_Barr%C3%A8re",
+  "file": "Georges Barrère 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Georges_Barr%C3%A8re_01.jpg",
+  "license": "Public domain",
+  "author": "self",
+  "date": "1908",
+  "credit": "Los Angeles Public Library (original in Bibliotheque de Lausanne Archive, Switzerland)",
+  "crop": [
+   349,
+   0,
+   1055,
+   881
+  ],
+  "source_size": [
+   1280,
+   1554
+  ],
+  "output": "barrere.jpg"
+ },
+ "battistini": {
+  "name": "Mattia Battistini",
+  "link": "https://en.wikipedia.org/wiki/Mattia_Battistini",
+  "file": "Battistini M.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Battistini_M.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "before 1917date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-00-00T00:00:00Z/9",
+  "credit": "https://coberu.ru/auctions/19697/",
+  "crop": [
+   165,
+   2,
+   513,
+   436
+  ],
+  "source_size": [
+   614,
+   850
+  ],
+  "output": "battistini.jpg"
+ },
+ "bernard": {
+  "name": "Mike Bernard",
+  "link": "https://en.wikipedia.org/wiki/Mike_Bernard_(musician)",
+  "file": "Ragtime Pianist Mike Bernard Portrait.gif",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragtime_Pianist_Mike_Bernard_Portrait.gif",
+  "license": "Public domain",
+  "author": "None (Life time: None)",
+  "date": "1910",
+  "credit": "Original publication: New York Daily Mirror Immediate source: Ragpiano.com - self - colorized by contributor",
+  "crop": [
+   0,
+   0,
+   96,
+   120
+  ],
+  "source_size": [
+   98,
+   120
+  ],
+  "output": "bernard.jpg"
+ },
+ "bourdon": {
+  "name": "Rosario Bourdon",
+  "link": "https://en.wikipedia.org/wiki/Rosario_Bourdon",
+  "file": "RosarioBourdonPortrait.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:RosarioBourdonPortrait.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1923-10",
+  "credit": "http://www.collectionscanada.ca/gramophone/m2-150-e.php?uid=m2-nlc004408&amp;uidc=recKey",
+  "crop": [
+   0,
+   0,
+   582,
+   727
+  ],
+  "source_size": [
+   582,
+   785
+  ],
+  "output": "bourdon.jpg"
+ },
+ "brahms": {
+  "name": "Johannes Brahms",
+  "link": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+  "file": "JohannesBrahms.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JohannesBrahms.jpg",
+  "license": "Public domain",
+  "author": "C. Brasch, Berlin (biography)",
+  "date": "1889",
+  "credit": "http://wicr.uindy.edu/Education/Composers/BrahmsJ.html",
+  "crop": [
+   131,
+   139,
+   1007,
+   1234
+  ],
+  "source_size": [
+   1280,
+   1676
+  ],
+  "output": "brahms.jpg"
+ },
+ "breeskin": {
+  "name": "Elias Breeskin",
+  "link": "https://en.wikipedia.org/wiki/Elias_Breeskin",
+  "file": "Breeskin LCCN2014712139.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Breeskin_LCCN2014712139.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "1900",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014712139 Image download: https://cdn.loc.gov/service/pnp/ggbain/31900/31986v.jpg Original url: https://www.loc.gov/pictures/item/2014712139/",
+  "crop": [
+   462,
+   171,
+   988,
+   829
+  ],
+  "source_size": [
+   1280,
+   1763
+  ],
+  "output": "breeskin.jpg"
+ },
+ "caruso": {
+  "name": "Enrico Caruso",
+  "link": "https://en.wikipedia.org/wiki/Enrico_Caruso",
+  "file": "Enrico Caruso tenor.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Enrico_Caruso_tenor.jpg",
+  "license": "Public domain",
+  "author": "Copyright by Laveccha Studio, Chicago (no. 3).",
+  "date": "1910-11-07",
+  "credit": "Commons",
+  "crop": [
+   0,
+   0,
+   749,
+   936
+  ],
+  "source_size": [
+   749,
+   968
+  ],
+  "output": "caruso.jpg"
+ },
+ "casals": {
+  "name": "Pablo Casals",
+  "link": "https://en.wikipedia.org/wiki/Pablo_Casals",
+  "file": "Pablocasals (cropped 3x4).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pablocasals_(cropped_3x4).jpg",
+  "license": "Public domain",
+  "author": "Bain News Service",
+  "date": "Unknown date c. 1910s-1920s",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.23448.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   0,
+   0,
+   720,
+   900
+  ],
+  "source_size": [
+   720,
+   960
+  ],
+  "output": "casals.jpg"
+ },
+ "chalmers": {
+  "name": "Thomas Chalmers",
+  "link": "https://en.wikipedia.org/wiki/Thomas_Hardie_Chalmers",
+  "file": "Thomas Chalmers 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Thomas_Chalmers_1.jpg",
+  "license": "Public domain",
+  "author": "White Studios, New York (Bain News Service)",
+  "date": "circa 1915date QS:P,+1915-00-00T00:00:00Z/9,P1480,Q5727902",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.14072.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   0,
+   0,
+   653,
+   816
+  ],
+  "source_size": [
+   653,
+   863
+  ],
+  "output": "chalmers.jpg"
+ },
+ "constantino": {
+  "name": "Florencio Constantino",
+  "link": "https://en.wikipedia.org/wiki/Florencio_Constantino",
+  "file": "Florencio Constantino, Bain Collection.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Florencio_Constantino,_Bain_Collection.jpg",
+  "license": "Public domain",
+  "author": "Richard Arthur Norton (1958- ) at en.wikipedia",
+  "date": "",
+  "credit": "Bain News Service, hdl.loc.gov/loc.pnp/ggbain.15225",
+  "crop": [
+   65,
+   0,
+   429,
+   456
+  ],
+  "source_size": [
+   495,
+   760
+  ],
+  "output": "constantino.jpg"
+ },
+ "couturier": {
+  "name": "Ernst Albert Couturier",
+  "link": "https://en.wikipedia.org/wiki/E._A._Couturier",
+  "file": "EA Couturier 1909.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:EA_Couturier_1909.jpg",
+  "license": "Public domain",
+  "author": "Frank Holton Company",
+  "date": "2013-06-09 11:05:33",
+  "credit": "Holtons Harmony Hints advertisement periodical Summer 1909",
+  "crop": [
+   94,
+   9,
+   531,
+   555
+  ],
+  "source_size": [
+   605,
+   725
+  ],
+  "output": "couturier.jpg"
+ },
+ "crawford": {
+  "name": "Jesse Crawford",
+  "link": "https://en.wikipedia.org/wiki/Jesse_Crawford",
+  "file": "Jesse Crawford LCCN2014711565.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jesse_Crawford_LCCN2014711565.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "1900",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014711565 Image download: https://cdn.loc.gov/service/pnp/ggbain/31400/31410v.jpg Original url: https://www.loc.gov/pictures/item/2014711565/",
+  "crop": [
+   0,
+   0,
+   1280,
+   1600
+  ],
+  "source_size": [
+   1280,
+   1727
+  ],
+  "output": "crawford.jpg"
+ },
+ "czerwonky": {
+  "name": "Richard Czerwonky",
+  "link": "",
+  "file": "Richard Czerwonky, Violinist - DPLA - 2e713a42595232e1602db7f444df85b7.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Richard_Czerwonky,_Violinist_-_DPLA_-_2e713a42595232e1602db7f444df85b7.jpg",
+  "license": "Public domain",
+  "author": "",
+  "date": "",
+  "credit": "This file was contributed to Wikimedia Commons by Hennepin County Library as part of a cooperation project. The donation was facilitated by the Digital Public Library of America, via its partner Minnesota Digital Library. Record in source catalog DPLA identifier: 2e713a42595232e1602db7f444df85b7",
+  "crop": [
+   446,
+   55,
+   936,
+   668
+  ],
+  "source_size": [
+   1280,
+   1856
+  ],
+  "output": "czerwonky.jpg"
+ },
+ "dalmaine": {
+  "name": "Charles D'Almaine",
+  "link": "https://en.wikipedia.org/wiki/Charles_D%27Almaine",
+  "file": "Charles D'Almaine.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Charles_D%27Almaine.jpg",
+  "license": "Public domain",
+  "author": "Photographer uncredited",
+  "date": "1900-01-01",
+  "credit": "Carte de visite, ca. 1900",
+  "crop": [
+   96,
+   0,
+   313,
+   270
+  ],
+  "source_size": [
+   407,
+   719
+  ],
+  "output": "dalmaine.jpg"
+ },
+ "debussy": {
+  "name": "Claude Debussy",
+  "link": "https://en.wikipedia.org/wiki/Claude_Debussy",
+  "file": "Claude Debussy by Atelier Nadar.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_by_Atelier_Nadar.jpg",
+  "license": "Public domain",
+  "author": "Adam Cuerden",
+  "date": "1890-1910",
+  "credit": "This file comes from Gallica Digital Library and is available under the digital ID btv1b53118843k/f1",
+  "crop": [
+   227,
+   60,
+   1242,
+   1329
+  ],
+  "source_size": [
+   1280,
+   1790
+  ],
+  "output": "debussy.jpg"
+ },
+ "destinn": {
+  "name": "Emmy Destinn",
+  "link": "https://en.wikipedia.org/wiki/Emmy_Destinn",
+  "file": "Ema Destinová 1904.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ema_Destinov%C3%A1_1904.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1904",
+  "credit": "Datenbank Tripota in der Wissenschaftlichen Bibliothek der Stadt Trier/Stadtarchiv",
+  "crop": [
+   43,
+   74,
+   557,
+   716
+  ],
+  "source_size": [
+   608,
+   900
+  ],
+  "output": "destinn.jpg"
+ },
+ "elman": {
+  "name": "Mischa Elman",
+  "link": "https://en.wikipedia.org/wiki/Mischa_Elman",
+  "file": "Mischa Elman LCCN2014682767.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mischa_Elman_LCCN2014682767.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014682767 Image download: https://cdn.loc.gov/service/pnp/ggbain/02700/02772v.jpg Original url: https://www.loc.gov/pictures/item/2014682767/",
+  "crop": [
+   625,
+   159,
+   816,
+   398
+  ],
+  "source_size": [
+   1280,
+   934
+  ],
+  "output": "elman.jpg"
+ },
+ "evan-williams": {
+  "name": "Evan Williams",
+  "link": "https://en.wikipedia.org/wiki/Evan_Williams_(tenor)",
+  "file": "Harry Evan Williams facing forward circa 1917.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Harry_Evan_Williams_facing_forward_circa_1917.jpg",
+  "license": "Public domain",
+  "author": "Bain",
+  "date": "1917",
+  "credit": "Library of Congress",
+  "crop": [
+   154,
+   215,
+   445,
+   579
+  ],
+  "source_size": [
+   703,
+   1024
+  ],
+  "output": "evan-williams.jpg"
+ },
+ "forte": {
+  "name": "Carmen Forté",
+  "link": "https://www.wikidata.org/wiki/Q114050516",
+  "file": "Carmen Forté.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Carmen_Fort%C3%A9.jpg",
+  "license": "Public domain",
+  "author": "Cautin &amp; Berger",
+  "date": "1903",
+  "credit": "http://www.archeophone.org/carmenforte/discographie.php",
+  "crop": [
+   242,
+   129,
+   672,
+   667
+  ],
+  "source_size": [
+   817,
+   1076
+  ],
+  "output": "forte.jpg"
+ },
+ "garden": {
+  "name": "Mary Garden",
+  "link": "https://en.wikipedia.org/wiki/Mary_Garden",
+  "file": "Mary Garden 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mary_Garden_2.jpg",
+  "license": "Public domain",
+  "author": "Mishkin, New York",
+  "date": "Unknown date",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.00607.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   91,
+   55,
+   1103,
+   1321
+  ],
+  "source_size": [
+   1280,
+   1995
+  ],
+  "output": "garden.jpg"
+ },
+ "gardner": {
+  "name": "Samuel Gardner",
+  "link": "https://en.wikipedia.org/wiki/Samuel_Gardner",
+  "file": "S. Gardner LOC 24323723999.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:S._Gardner_LOC_24323723999.jpg",
+  "license": "Public domain",
+  "author": "The Library of Congress",
+  "date": "",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.25988.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   563,
+   182,
+   819,
+   502
+  ],
+  "source_size": [
+   1024,
+   699
+  ],
+  "output": "gardner.jpg"
+ },
+ "godowsky": {
+  "name": "Leopold Godowsky",
+  "link": "https://en.wikipedia.org/wiki/Leopold_Godowsky",
+  "file": "LeopoldGodowsky55.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:LeopoldGodowsky55.jpg",
+  "license": "Public domain",
+  "author": "Carl Van Vechten",
+  "date": "9 May 1935date QS:P571,+1935-05-09T00:00:00Z/11",
+  "credit": "Van Vechten Collection at Library of Congress",
+  "crop": [
+   30,
+   42,
+   325,
+   412
+  ],
+  "source_size": [
+   350,
+   412
+  ],
+  "output": "godowsky.jpg"
+ },
+ "grieg": {
+  "name": "Edvard Grieg",
+  "link": "https://en.wikipedia.org/wiki/Edvard_Grieg",
+  "file": "(Edvard Grieg portrait) (3470673354).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:(Edvard_Grieg_portrait)_(3470673354).jpg",
+  "license": "No restrictions",
+  "author": "Bergen Public Library Norway from Bergen, Norway",
+  "date": "2004-04-15 14:08",
+  "credit": "[Edvard Grieg portrait]",
+  "crop": [
+   23,
+   60,
+   1111,
+   1420
+  ],
+  "source_size": [
+   1212,
+   1900
+  ],
+  "output": "grieg.jpg"
+ },
+ "grunfeld": {
+  "name": "Alfred Grünfeld",
+  "link": "https://en.wikipedia.org/wiki/Alfred_Gr%C3%BCnfeld",
+  "file": "Alfred Grünfeld Austrian pianist 1906.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alfred_Gr%C3%BCnfeld_Austrian_pianist_1906.jpg",
+  "license": "Public domain",
+  "author": "Erwin Raupp",
+  "date": "1906",
+  "credit": "scanned from original photograph in my family collection",
+  "crop": [
+   0,
+   0,
+   1280,
+   1600
+  ],
+  "source_size": [
+   1280,
+   1841
+  ],
+  "output": "grunfeld.jpg"
+ },
+ "hager": {
+  "name": "Frederick W. Hager",
+  "link": "https://en.wikipedia.org/wiki/Frederick_W._Hager",
+  "file": "Frederick W. Hager.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frederick_W._Hager.jpg",
+  "license": "Public domain",
+  "author": "Magazine published by the Phonoscope Publishing Company. Photo uncredited.",
+  "date": "1898-09-01",
+  "credit": "Phonoscope Vol. 2, No. 9 (September 1898)",
+  "crop": [
+   331,
+   69,
+   841,
+   706
+  ],
+  "source_size": [
+   1109,
+   1596
+  ],
+  "output": "hager.jpg"
+ },
+ "hambourg": {
+  "name": "Boris Hambourg",
+  "link": "https://en.wikipedia.org/wiki/Boris_Hambourg",
+  "file": "Boris Hambourg with cello (I0014515).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Boris_Hambourg_with_cello_(I0014515).jpg",
+  "license": "Public domain",
+  "author": "Melvin Ormond Hammond",
+  "date": "June 1912date QS:P571,+1912-06-00T00:00:00Z/10",
+  "credit": "All images from the M.O. Hammond fonds were uploaded as part of the Archives of Ontario’s GLAM Wiki project.",
+  "crop": [
+   481,
+   216,
+   934,
+   782
+  ],
+  "source_size": [
+   1280,
+   1845
+  ],
+  "output": "hambourg.jpg"
+ },
+ "heinemann": {
+  "name": "Alexander Heinemann",
+  "link": "https://en.wikipedia.org/wiki/Alexander_Heinemann",
+  "file": "Heinemann, Alexander.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Heinemann,_Alexander.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1907",
+  "credit": "https://archive.org/details/010HeinemannAlexander",
+  "crop": [
+   167,
+   134,
+   939,
+   1099
+  ],
+  "source_size": [
+   1280,
+   2024
+  ],
+  "output": "heinemann.jpg"
+ },
+ "herbert": {
+  "name": "Victor Herbert",
+  "link": "https://en.wikipedia.org/wiki/Victor_Herbert",
+  "file": "Victor Herbert.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Victor_Herbert.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "Undated, but would likely be about 1900.",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.35805.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   352,
+   19,
+   1120,
+   978
+  ],
+  "source_size": [
+   1280,
+   1783
+  ],
+  "output": "herbert.jpg"
+ },
+ "hofmann": {
+  "name": "Josef Hofmann",
+  "link": "https://en.wikipedia.org/wiki/Josef_Hofmann",
+  "file": "Josef Hofman 03.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Josef_Hofman_03.jpg",
+  "license": "Public domain",
+  "author": "Unknown (Bain News Service, publisher)",
+  "date": "Unknown date",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.23410.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   304,
+   65,
+   995,
+   928
+  ],
+  "source_size": [
+   1280,
+   1706
+  ],
+  "output": "hofmann.jpg"
+ },
+ "kindler": {
+  "name": "Hans Kindler",
+  "link": "https://en.wikipedia.org/wiki/Hans_Kindler",
+  "file": "JohannesKindler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:JohannesKindler.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1910",
+  "credit": "This image was downloaded from http://www.kindlercello.org/Images/kindler.jpg",
+  "crop": [
+   114,
+   0,
+   834,
+   900
+  ],
+  "source_size": [
+   948,
+   1500
+  ],
+  "output": "kindler.jpg"
+ },
+ "kreisler": {
+  "name": "Fritz Kreisler",
+  "link": "https://en.wikipedia.org/wiki/Fritz_Kreisler",
+  "file": "Kreisler.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kreisler.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "Unknown date",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.36071.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   0,
+   0,
+   940,
+   1176
+  ],
+  "source_size": [
+   981,
+   1176
+  ],
+  "output": "kreisler.jpg"
+ },
+ "kronold": {
+  "name": "Hans Kronold",
+  "link": "https://en.wikipedia.org/wiki/Hans_Kronold",
+  "file": "Hans Kronold Photo 2.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Hans_Kronold_Photo_2.png",
+  "license": "Public domain",
+  "author": "The Saratogian",
+  "date": "1921-04-02",
+  "credit": "http://fultonhistory.com/Newspapers%2021/Saratoga%20Springs%20NY%20Saratogian/Saratoga%20Springs%20NY%20Saratogian%201921/Saratoga%20Springs%20NY%20Saratogian%201921%20-%200772.pdf",
+  "crop": [
+   37,
+   0,
+   191,
+   193
+  ],
+  "source_size": [
+   229,
+   322
+  ],
+  "output": "kronold.jpg"
+ },
+ "la-forge": {
+  "name": "Frank La Forge",
+  "link": "https://en.wikipedia.org/wiki/Frank_La_Forge",
+  "file": "Frank La Forge in 1916.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Frank_La_Forge_in_1916.jpg",
+  "license": "Public domain",
+  "author": "Bain",
+  "date": "1916",
+  "credit": "Library of Congress",
+  "crop": [
+   388,
+   73,
+   659,
+   411
+  ],
+  "source_size": [
+   1024,
+   707
+  ],
+  "output": "la-forge.jpg"
+ },
+ "lassalle": {
+  "name": "Jean Lassalle",
+  "link": "https://fr.wikipedia.org/wiki/Jean_Lassalle_(baryton)",
+  "file": "Jean Lassalle Paris-Artiste mai 1884.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jean_Lassalle_Paris-Artiste_mai_1884.jpg",
+  "license": "Public domain",
+  "author": "Wilhem Benque",
+  "date": "1884",
+  "credit": "This file comes from Gallica Digital Library and is available under the digital ID bpt6k1065536q",
+  "crop": [
+   2,
+   273,
+   1280,
+   1870
+  ],
+  "source_size": [
+   1280,
+   1870
+  ],
+  "output": "lassalle.jpg"
+ },
+ "leoncavallo": {
+  "name": "Ruggero Leoncavallo",
+  "link": "https://en.wikipedia.org/wiki/Ruggero_Leoncavallo",
+  "file": "Ruggiero leoncavallo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruggiero_leoncavallo.jpg",
+  "license": "Public domain",
+  "author": "",
+  "date": "",
+  "credit": "",
+  "crop": [
+   242,
+   0,
+   1037,
+   993
+  ],
+  "source_size": [
+   1280,
+   1656
+  ],
+  "output": "leoncavallo.jpg"
+ },
+ "mantia": {
+  "name": "Simone Mantia",
+  "link": "https://en.wikipedia.org/wiki/Simone_Mantia",
+  "file": "Simone Mantia.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Simone_Mantia.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "between 1893 and 1903date QS:P,+1500-00-00T00:00:00Z/6,P1319,+1893-00-00T00:00:00Z/9,P1326,+1903-00-00T00:00:00Z/9",
+  "credit": "Pan-American Exposition Publicity still",
+  "crop": [
+   0,
+   0,
+   397,
+   496
+  ],
+  "source_size": [
+   397,
+   500
+  ],
+  "output": "mantia.jpg"
+ },
+ "marechal": {
+  "name": "Maurice Maréchal",
+  "link": "https://en.wikipedia.org/wiki/Maurice_Mar%C3%A9chal",
+  "file": "Maurice Maréchal in Tokyo.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maurice_Mar%C3%A9chal_in_Tokyo.jpg",
+  "license": "Public domain",
+  "author": "Unattributed",
+  "date": "Unspecified",
+  "credit": "Bibliothèque nationale de France",
+  "crop": [
+   84,
+   0,
+   394,
+   387
+  ],
+  "source_size": [
+   479,
+   646
+  ],
+  "output": "marechal.jpg"
+ },
+ "mcclellan": {
+  "name": "John J. McClellan",
+  "link": "https://en.wikipedia.org/wiki/John_J._McClellan",
+  "file": "John J. McClellan.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:John_J._McClellan.jpg",
+  "license": "Public domain",
+  "author": "Charles Roscoe Savage",
+  "date": "1905",
+  "credit": "Cropped from: C. R. Savage collection at the Harold B. Lee Library, Digital Collections, Brigham Young University, Call Number PH 2636",
+  "crop": [
+   64,
+   15,
+   328,
+   345
+  ],
+  "source_size": [
+   363,
+   484
+  ],
+  "output": "mcclellan.jpg"
+ },
+ "moor": {
+  "name": "Emánuel Moór",
+  "link": "https://en.wikipedia.org/wiki/Em%C3%A1nuel_Mo%C3%B3r",
+  "file": "Moór Emánuel zeneszerző.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mo%C3%B3r_Em%C3%A1nuel_zeneszerz%C5%91.jpg",
+  "license": "Public domain",
+  "author": "Photo: de Jongh",
+  "date": "circa 1900-1910",
+  "credit": "http://www.hungarian-composers.com/zeneszerzok-m.htm",
+  "crop": [
+   0,
+   0,
+   777,
+   971
+  ],
+  "source_size": [
+   777,
+   1050
+  ],
+  "output": "moor.jpg"
+ },
+ "moreschi": {
+  "name": "Alessandro Moreschi",
+  "link": "https://en.wikipedia.org/wiki/Alessandro_Moreschi",
+  "file": "Alessandro Moreschi 1900 ca.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Alessandro_Moreschi_1900_ca.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "circa 1900date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902",
+  "credit": "coromoreschi.it",
+  "crop": [
+   19,
+   0,
+   694,
+   843
+  ],
+  "source_size": [
+   798,
+   843
+  ],
+  "output": "moreschi.jpg"
+ },
+ "neitzel": {
+  "name": "Otto Neitzel",
+  "link": "https://en.wikipedia.org/wiki/Otto_Neitzel",
+  "file": "Otto Neitzel.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Otto_Neitzel.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "before 1920date QS:P,+1920-00-00T00:00:00Z/7,P1326,+1920-00-00T00:00:00Z/9, dem Todesjahr von Otto Neitzel",
+  "credit": "Pommersche Lebensbilder, 1936",
+  "crop": [
+   0,
+   0,
+   508,
+   635
+  ],
+  "source_size": [
+   508,
+   742
+  ],
+  "output": "neitzel.jpg"
+ },
+ "nikisch": {
+  "name": "Arthur Nikisch",
+  "link": "https://en.wikipedia.org/wiki/Arthur_Nikisch",
+  "file": "Arthur Nikisch LCCN2014712922 (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur_Nikisch_LCCN2014712922_(cropped).jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "1920",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014712922 Image download: https://cdn.loc.gov/service/pnp/ggbain/32700/32770v.jpg Original url: https://www.loc.gov/pictures/item/2014712922/",
+  "crop": [
+   76,
+   100,
+   1203,
+   1508
+  ],
+  "source_size": [
+   1280,
+   2011
+  ],
+  "output": "nikisch.jpg"
+ },
+ "paoli": {
+  "name": "Antonio Paoli",
+  "link": "https://en.wikipedia.org/wiki/Antonio_Paoli",
+  "file": "Antonio Paoli, tenor operístico puertorriqueño nacido en Barrio Cuarto, Ponce, Puerto Rico.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Antonio_Paoli,_tenor_oper%C3%ADstico_puertorrique%C3%B1o_nacido_en_Barrio_Cuarto,_Ponce,_Puerto_Rico.jpg",
+  "license": "Public domain",
+  "author": "",
+  "date": "",
+  "credit": "Obtained the institute of Puerto Rican Culture at: www.icp.gobierno.pr/ revistas/ can also be found at: http://www.findagrave.com/cgi-bin/fg.cgi?GRid=9915731&amp;page=gr",
+  "crop": [
+   0,
+   0,
+   250,
+   312
+  ],
+  "source_size": [
+   250,
+   371
+  ],
+  "output": "paoli.jpg"
+ },
+ "parlow": {
+  "name": "Kathleen Parlow",
+  "link": "https://en.wikipedia.org/wiki/Kathleen_Parlow",
+  "file": "KathleenParlow1905.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:KathleenParlow1905.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1905",
+  "credit": "http://www.collectionscanada.ca/4/4/m2-150.1-e.php?uid=m2&amp;uidc=CollectionCd&amp;sk=51&amp;&amp;&amp;&amp;&amp;&amp;PHPSESSID=m0ehbuovm6jqe6acqljorp6703",
+  "crop": [
+   61,
+   0,
+   479,
+   523
+  ],
+  "source_size": [
+   600,
+   780
+  ],
+  "output": "parlow.jpg"
+ },
+ "pasternack": {
+  "name": "Josef Pasternack",
+  "link": "https://en.wikipedia.org/wiki/Josef_Pasternack",
+  "file": "Josef Pasternack.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Josef_Pasternack.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1910",
+  "credit": "https://iiif.library.utoronto.ca/image/v2/musiclibrary:2255/full/full/0/default.jpg",
+  "crop": [
+   0,
+   5,
+   1064,
+   1335
+  ],
+  "source_size": [
+   1064,
+   1565
+  ],
+  "output": "pasternack.jpg"
+ },
+ "patti": {
+  "name": "Adelina Patti",
+  "link": "https://en.wikipedia.org/wiki/Adelina_Patti",
+  "file": "Adelina Patti portrait (11063797055) (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Adelina_Patti_portrait_(11063797055)_(cropped).jpg",
+  "license": "No restrictions",
+  "author": "Bergen Public Library Norway from Bergen, Norway",
+  "date": "Taken in 1874, uploaded 2013-11-26 09:31",
+  "credit": "Adelina Patti portrait",
+  "crop": [
+   0,
+   54,
+   647,
+   863
+  ],
+  "source_size": [
+   647,
+   863
+  ],
+  "output": "patti.jpg"
+ },
+ "pilzer": {
+  "name": "Maximilian Pilzer",
+  "link": "https://en.wikipedia.org/wiki/Maximilian_Pilzer",
+  "file": "Maximilian Pilzer (IMSO pp09).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maximilian_Pilzer_(IMSO_pp09).jpg",
+  "license": "Public domain",
+  "author": "Not listed ; Book published by Carl Fischer",
+  "date": "1917",
+  "credit": "File:Instruments of the Modern Symphony Orchestra.djvu",
+  "crop": [
+   198,
+   31,
+   419,
+   307
+  ],
+  "source_size": [
+   715,
+   1038
+  ],
+  "output": "pilzer.jpg"
+ },
+ "powell": {
+  "name": "Maud Powell",
+  "link": "https://en.wikipedia.org/wiki/Maud_Powell",
+  "file": "Maud Powell.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Maud_Powell.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1919",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID cph.3c10623.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   394,
+   46,
+   1150,
+   990
+  ],
+  "source_size": [
+   1280,
+   2042
+  ],
+  "output": "powell.jpg"
+ },
+ "pryor": {
+  "name": "Arthur Pryor",
+  "link": "https://en.wikipedia.org/wiki/Arthur_Pryor",
+  "file": "Arthur Pryor (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur_Pryor_(cropped).jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "No date (N.D.)",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014717623 Image download: https://cdn.loc.gov/service/pnp/ggbain/37400/37475v.jpg Original url: https://www.loc.gov/pictures/item/2014717623/",
+  "crop": [
+   0,
+   0,
+   396,
+   495
+  ],
+  "source_size": [
+   396,
+   572
+  ],
+  "output": "pryor.jpg"
+ },
+ "rachmaninoff": {
+  "name": "Sergei Rachmaninoff",
+  "link": "https://en.wikipedia.org/wiki/Sergei_Rachmaninoff",
+  "file": "Sergei Rachmaninoff LOC 30160 cropped.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_LOC_30160_cropped.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service",
+  "date": "Unknown date",
+  "credit": "Library of Congress / http://hdl.loc.gov/loc.pnp/ggbain.30160",
+  "crop": [
+   438,
+   67,
+   944,
+   699
+  ],
+  "source_size": [
+   1280,
+   1580
+  ],
+  "output": "rachmaninoff.jpg"
+ },
+ "reimers": {
+  "name": "Paul Reimers",
+  "link": "https://www.wikidata.org/wiki/Q40813535",
+  "file": "Paul Reimers LCCN2014715310.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Paul_Reimers_LCCN2014715310.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "1900",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014715310 Image download: https://cdn.loc.gov/service/pnp/ggbain/35100/35158v.jpg Original url: https://www.loc.gov/pictures/item/2014715310/",
+  "crop": [
+   730,
+   241,
+   1025,
+   611
+  ],
+  "source_size": [
+   1280,
+   1880
+  ],
+  "output": "reimers.jpg"
+ },
+ "salvi": {
+  "name": "Alberto Salvi",
+  "link": "",
+  "file": "Salvi LCCN2014713429.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Salvi_LCCN2014713429.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "circa 1921date QS:P,+1921-00-00T00:00:00Z/9,P1480,Q5727902",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014713429 Image download: https://cdn.loc.gov/service/pnp/ggbain/33200/33277v.jpg Original url: https://www.loc.gov/pictures/item/2014713429/",
+  "crop": [
+   425,
+   270,
+   932,
+   905
+  ],
+  "source_size": [
+   1280,
+   1787
+  ],
+  "output": "salvi.jpg"
+ },
+ "slezak": {
+  "name": "Leo Slezak",
+  "link": "https://en.wikipedia.org/wiki/Leo_Slezak",
+  "file": "Leo Slezak (-1911).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leo_Slezak_(-1911).jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "before 1911date QS:P,+1911-00-00T00:00:00Z/7,P1326,+1911-00-00T00:00:00Z/9",
+  "credit": "\"Nowości Illustrowane\" 46/1911 (https://jbc.bj.uj.edu.pl/publication/130463)",
+  "crop": [
+   0,
+   3,
+   1114,
+   1396
+  ],
+  "source_size": [
+   1114,
+   1635
+  ],
+  "output": "slezak.jpg"
+ },
+ "spalding": {
+  "name": "Albert Spalding",
+  "link": "https://en.wikipedia.org/wiki/Albert_Spalding_(violinist)",
+  "file": "Albert Spalding (August 15, 1888 – May 26, 1953) in 1915.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Albert_Spalding_(August_15,_1888_%E2%80%93_May_26,_1953)_in_1915.jpg",
+  "license": "Public domain",
+  "author": "Bain",
+  "date": "2013-11-24 20:23:41",
+  "credit": "Library of Congress",
+  "crop": [
+   241,
+   80,
+   413,
+   296
+  ],
+  "source_size": [
+   702,
+   1024
+  ],
+  "output": "spalding.jpg"
+ },
+ "stransky": {
+  "name": "Josef Stransky",
+  "link": "https://en.wikipedia.org/wiki/Josef_Str%C3%A1nsk%C3%BD",
+  "file": "Jos. Stransky LCCN2014686067.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Jos._Stransky_LCCN2014686067.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014686067 Image download: https://cdn.loc.gov/service/pnp/ggbain/06000/06074v.jpg Original url: https://www.loc.gov/pictures/item/2014686067/",
+  "crop": [
+   0,
+   0,
+   1280,
+   1600
+  ],
+  "source_size": [
+   1280,
+   1763
+  ],
+  "output": "stransky.jpg"
+ },
+ "sullivan": {
+  "name": "Arthur Sullivan",
+  "link": "https://en.wikipedia.org/wiki/Arthur_Sullivan",
+  "file": "Arthur Sullivan 1898cr.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Arthur_Sullivan_1898cr.jpg",
+  "license": "Public domain",
+  "author": "Unknown (Elliott &amp; Fry)",
+  "date": "1898",
+  "credit": "https://www.npg.org.uk/collections/search/person/mp04368",
+  "crop": [
+   0,
+   0,
+   592,
+   740
+  ],
+  "source_size": [
+   592,
+   789
+  ],
+  "output": "sullivan.jpg"
+ },
+ "tamagno": {
+  "name": "Francesco Tamagno",
+  "link": "https://en.wikipedia.org/wiki/Francesco_Tamagno",
+  "file": "Francesco Tamagno by Gian- from it.wiki.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Francesco_Tamagno_by_Gian-_from_it.wiki.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "19th centurydate QS:P,+1850-00-00T00:00:00Z/7",
+  "credit": "it.wikipedia (from [1])",
+  "crop": [
+   61,
+   0,
+   263,
+   252
+  ],
+  "source_size": [
+   325,
+   420
+  ],
+  "output": "tamagno.jpg"
+ },
+ "tollefsen-trio": {
+  "name": "The Tollefsen Trio",
+  "link": "",
+  "file": "Tollefsen Trio.png",
+  "page": "https://commons.wikimedia.org/wiki/File:Tollefsen_Trio.png",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1909-03-20",
+  "credit": "Musical America, Volume IX, Number 19, March 20, 1909, page 27",
+  "crop": [
+   2,
+   0,
+   372,
+   463
+  ],
+  "source_size": [
+   375,
+   463
+  ],
+  "output": "tollefsen-trio.jpg"
+ },
+ "van-rooy": {
+  "name": "Anton van Rooy",
+  "link": "https://en.wikipedia.org/wiki/Anton_van_Rooy",
+  "file": "Anton van Rooy as The Wanderer in Siegfried 1906 - Aimé Dupont.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Anton_van_Rooy_as_The_Wanderer_in_Siegfried_1906_-_Aim%C3%A9_Dupont.jpg",
+  "license": "Public domain",
+  "author": "Studio Aimé Dupont, New York",
+  "date": "copyright 1906?",
+  "credit": "Met Opera website; linked from here.",
+  "crop": [
+   156,
+   0,
+   750,
+   742
+  ],
+  "source_size": [
+   907,
+   1237
+  ],
+  "output": "van-rooy.jpg"
+ },
+ "wendling": {
+  "name": "Karl Wendling",
+  "link": "https://en.wikipedia.org/wiki/Karl_Wendling",
+  "file": "Karl Wendling, 1912.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Karl_Wendling,_1912.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1912",
+  "credit": "Carl Esser: Die neuen Königl. Hof-Theater zu Stuttgart : zur Weihe und bleibenden Erinnerung. Stuttgart um 1912.",
+  "crop": [
+   0,
+   25,
+   290,
+   388
+  ],
+  "source_size": [
+   290,
+   416
+  ],
+  "output": "wendling.jpg"
+ },
+ "willeke": {
+  "name": "Willem Willeke",
+  "link": "https://de.wikipedia.org/wiki/Willem_Willeke",
+  "file": "W. Willeke LCCN2014710477.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:W._Willeke_LCCN2014710477.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "1915",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014710477 Image download: https://cdn.loc.gov/service/pnp/ggbain/30300/30319v.jpg Original url: https://www.loc.gov/pictures/item/2014710477/",
+  "crop": [
+   230,
+   125,
+   413,
+   354
+  ],
+  "source_size": [
+   696,
+   1024
+  ],
+  "output": "willeke.jpg"
+ },
+ "wullner": {
+  "name": "Franz Wüllner",
+  "link": "https://en.wikipedia.org/wiki/Franz_W%C3%BCllner",
+  "file": "Franz Wüllner.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Franz_W%C3%BCllner.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "before 1903date QS:P571,+1903-00-00T00:00:00Z/7,P1326,+1903-00-00T00:00:00Z/9",
+  "credit": "http://www.deutschefotothek.de/documents/obj/90037270",
+  "crop": [
+   98,
+   13,
+   771,
+   856
+  ],
+  "source_size": [
+   960,
+   1200
+  ],
+  "output": "wullner.jpg"
+ },
+ "zenatello": {
+  "name": "Giovanni Zenatello",
+  "link": "https://en.wikipedia.org/wiki/Giovanni_Zenatello",
+  "file": "Giovanni Zenatello circa 1910.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Giovanni_Zenatello_circa_1910.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1910",
+  "credit": "http://en.wikipedia.org/wiki/File:Giovanni_Zenatello_circa_1910.jpg",
+  "crop": [
+   47,
+   0,
+   326,
+   348
+  ],
+  "source_size": [
+   374,
+   581
+  ],
+  "output": "zenatello.jpg"
+ },
+ "zimbalist": {
+  "name": "Efrem Zimbalist",
+  "link": "https://en.wikipedia.org/wiki/Efrem_Zimbalist",
+  "file": "Ephram Zimbalist LCCN2014686100.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ephram_Zimbalist_LCCN2014686100.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014686100 Image download: https://cdn.loc.gov/service/pnp/ggbain/06100/06107v.jpg Original url: https://www.loc.gov/pictures/item/2014686100/",
+  "crop": [
+   400,
+   119,
+   1022,
+   896
+  ],
+  "source_size": [
+   1280,
+   1779
+  ],
+  "output": "zimbalist.jpg"
+ }
+}
