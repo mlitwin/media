@@ -88,6 +88,22 @@
   "bytes": 3657728
  },
  {
+  "id": "cyl-0513",
+  "page": "chamber",
+  "url": "https://cylinders.s3-us-west-2.amazonaws.com/0000/0513/cusb-cyl0513d.mp3",
+  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025170110203776",
+  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
+  "copy": true
+ },
+ {
+  "id": "cyl-0515",
+  "page": "chamber",
+  "url": "https://cylinders.s3-us-west-2.amazonaws.com/0000/0515/cusb-cyl0515d.mp3",
+  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025170100203776",
+  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
+  "copy": true
+ },
+ {
   "id": "cyl-0592",
   "page": "encores",
   "url": "https://cylinders.s3-us-west-2.amazonaws.com/0000/0592/cusb-cyl0592d.mp3",
@@ -152,6 +168,14 @@
   "original": "cyl-1089.mp3",
   "sha256": "35e8f96e6f1a5f59e47b207d030e2e52e5af0524bfc1da8359f632b7ae36c565",
   "bytes": 4096000
+ },
+ {
+  "id": "cyl-11203",
+  "page": "chamber",
+  "url": "https://cylinders.s3-us-west-2.amazonaws.com/11000/11203/cusb-cyl11203d.mp3",
+  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990036522490203776",
+  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
+  "copy": true
  },
  {
   "id": "cyl-11206",
@@ -229,6 +253,14 @@
   "original": "cyl-16243.mp3",
   "sha256": "1cd558eeddeb55b3f2eb2369ed3dea267059428e68e60e76c97de7bcc7edd0f9",
   "bytes": 4815213
+ },
+ {
+  "id": "cyl-1687",
+  "page": "chamber",
+  "url": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1687/cusb-cyl1687d.mp3",
+  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025385920203776",
+  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
+  "copy": true
  },
  {
   "id": "cyl-1710",
@@ -396,6 +428,14 @@
   "bytes": 2265088
  },
  {
+  "id": "cyl-7061",
+  "page": "chamber",
+  "url": "https://cylinders.s3-us-west-2.amazonaws.com/7000/7061/cusb-cyl7061d.mp3",
+  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990028879170203776",
+  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
+  "copy": true
+ },
+ {
   "id": "cyl-7774",
   "page": "chamber",
   "url": "https://cylinders.s3-us-west-2.amazonaws.com/7000/7774/cusb-cyl7774d.mp3",
@@ -482,6 +522,14 @@
   "original": "garden-1904-cheveux.mp3",
   "sha256": "28743f28853be4d26b841d65348cd3d85a46c3f81baaa6d689ccf3459d4ca11a",
   "bytes": 1537588
+ },
+ {
+  "id": "garden-1904-pleure",
+  "page": "creators-and-composers",
+  "url": "https://archive.org/download/78_ilpleuredansmacouer_318_15/Ilpleuredansmacouer%20-%20Mary%20Garden%20-%20Debussy%20-%20Debussy.mp3",
+  "record": "https://archive.org/details/78_ilpleuredansmacouer_318_15",
+  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
+  "copy": true
  },
  {
   "id": "grieg-1903",
@@ -1439,6 +1487,14 @@
   "original": "tamagno-1903.ogg",
   "sha256": "7b3239614e72586ad665919590f6e191230caf3f80b6dc5b038fcafda7ba2a27",
   "bytes": 1320276
+ },
+ {
+  "id": "wendling-beethoven",
+  "page": "chamber",
+  "url": "https://archive.org/download/grammophon-65502-beethoven-quartet-in-a-op18-no5-iii-wendling-quartet/Grammophon%2065502%20Beethoven%20Quartet%20in%20A%20Op18%20No5%20%28iii%29%20Wendling%20Quartet.mp3",
+  "record": "https://archive.org/details/grammophon-65502-beethoven-quartet-in-a-op18-no5-iii-wendling-quartet",
+  "license": "Not copied: played from the source (no license stated for the transfer)",
+  "copy": false
  },
  {
   "id": "wendling-haydn",
