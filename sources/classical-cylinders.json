@@ -33,17 +33,6 @@
   "bytes": 1908935
  },
  {
-  "id": "caruso-1902",
-  "page": "opera",
-  "url": "https://archive.org/download/78_celesteaida_136_12/Celeste%20Aida%20-%20Enrico%20Caruso%20-%20Giuseppe%20Verdi%20-%20Salvatore%20Cottone.mp3",
-  "record": "https://archive.org/details/78_celesteaida_136_12",
-  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
-  "copy": true,
-  "original": "caruso-1902.mp3",
-  "sha256": "e4c00a84b18289859b24db95f0a870a360cbc9761cbb956572e93db3674e8c3f",
-  "bytes": 2235714
- },
- {
   "id": "caruso-leoncavallo-1904",
   "page": "creators-and-composers",
   "url": "https://archive.org/download/78_mattinata_137_04/Mattinata%20-%20Enrico%20Caruso%20-%20Ruggiero%20Leoncavallo%20-%20Ruggiero%20Leoncavallo.mp3",
@@ -97,28 +86,6 @@
   "original": "cyl-0448.mp3",
   "sha256": "6c4071488824ca8af88a65917742ef276870aed5612c07dea4acc8d84ab12074",
   "bytes": 3657728
- },
- {
-  "id": "cyl-0513",
-  "page": "chamber",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/0000/0513/cusb-cyl0513d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025170110203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-0513.mp3",
-  "sha256": "b19fe57784f4b3f4c2238a52123911e77e7f3967f91b3162415ff8256d61a14c",
-  "bytes": 4186112
- },
- {
-  "id": "cyl-0515",
-  "page": "chamber",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/0000/0515/cusb-cyl0515d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025170100203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-0515.mp3",
-  "sha256": "3d0f5891c84380d2dd53b5284df85335566a668ff2152646215a0f56d7ca8ec0",
-  "bytes": 3493888
  },
  {
   "id": "cyl-0592",
@@ -209,17 +176,6 @@
   "bytes": 10514185
  },
  {
-  "id": "cyl-1070",
-  "page": "salon",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1070/cusb-cyl1070d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025249910203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-1070.mp3",
-  "sha256": "0cf2dfce32365d6e45110298e9e8d03acb58d1cf64cd58bcebd06e6e314bf02f",
-  "bytes": 4386816
- },
- {
   "id": "cyl-1089",
   "page": "bach-beethoven-brahms",
   "url": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1089/cusb-cyl1089d.mp3",
@@ -229,17 +185,6 @@
   "original": "cyl-1089.mp3",
   "sha256": "35e8f96e6f1a5f59e47b207d030e2e52e5af0524bfc1da8359f632b7ae36c565",
   "bytes": 4096000
- },
- {
-  "id": "cyl-11203",
-  "page": "chamber",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/11000/11203/cusb-cyl11203d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990036522490203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-11203.mp3",
-  "sha256": "4add94244439e17ce60b6a381b5dab300f69fa6b67a2b5ef583f50ed01a5b211",
-  "bytes": 4404769
  },
  {
   "id": "cyl-11206",
@@ -308,17 +253,6 @@
   "bytes": 7204868
  },
  {
-  "id": "cyl-15639",
-  "page": "bach-beethoven-brahms",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/15000/15639/cusb-cyl15639d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025417560203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-15639.mp3",
-  "sha256": "bcf4ac205116e15005b4b35bb9ea9066d160c70c11250bb1975f0ecbf6482154",
-  "bytes": 10883020
- },
- {
   "id": "cyl-1574",
   "page": "encores",
   "url": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1574/cusb-cyl1574d.mp3",
@@ -352,17 +286,6 @@
   "bytes": 4083712
  },
  {
-  "id": "cyl-1687",
-  "page": "chamber",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1687/cusb-cyl1687d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025385920203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-1687.mp3",
-  "sha256": "fd57d855f7b7f0b09212ffec0400c6cf3dea6c9b4ac0990c592df5855006bd4f",
-  "bytes": 4198400
- },
- {
   "id": "cyl-1710",
   "page": "bach-beethoven-brahms",
   "url": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1710/cusb-cyl1710d.mp3",
@@ -383,17 +306,6 @@
   "original": "cyl-17350.mp3",
   "sha256": "0780cc203a1722c92bed14aec3d36f92403b7a18ea451b33d39090a89e1d20a0",
   "bytes": 10005218
- },
- {
-  "id": "cyl-17365",
-  "page": "encores",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/17000/17365/cusb-cyl17365d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=9948102359803776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-17365.mp3",
-  "sha256": "35e2f9aa61b0dc36edc12f739ae3f4b7a76c41f32bdb85b26bad9d13fef8cdcc",
-  "bytes": 4925952
  },
  {
   "id": "cyl-1744",
@@ -572,28 +484,6 @@
   "bytes": 2019328
  },
  {
-  "id": "cyl-3971",
-  "page": "salon",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/3000/3971/cusb-cyl3971d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025654690203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-3971.mp3",
-  "sha256": "b583fc814a845026c6105a811c874c59f384e59af1711e10eb332097d48ab1bc",
-  "bytes": 2314240
- },
- {
-  "id": "cyl-4043",
-  "page": "salon",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/4000/4043/cusb-cyl4043d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990028007710203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-4043.mp3",
-  "sha256": "b29fd63cb64940ce09c0e9ba318dee721264df7dee2629919d5b22c8bb07c78d",
-  "bytes": 4026368
- },
- {
   "id": "cyl-4437",
   "page": "salon",
   "url": "https://cylinders.s3-us-west-2.amazonaws.com/4000/4437/cusb-cyl4437d.mp3",
@@ -649,28 +539,6 @@
   "bytes": 2080768
  },
  {
-  "id": "cyl-6108",
-  "page": "encores",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/6000/6108/cusb-cyl6108d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990027531440203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-6108.mp3",
-  "sha256": "d4cb7ec04990c07cc0c94889df1562dc05f2da1322882323615190c5aa89c20a",
-  "bytes": 3940352
- },
- {
-  "id": "cyl-6149",
-  "page": "salon",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/6000/6149/cusb-cyl6149d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025098360203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-6149.mp3",
-  "sha256": "d1f32c28c5d4837dd3e1d95dcd48cbe44b125391b6da63f678c737ea08fa106d",
-  "bytes": 3960832
- },
- {
   "id": "cyl-6480",
   "page": "salon",
   "url": "https://cylinders.s3-us-west-2.amazonaws.com/6000/6480/cusb-cyl6480d.mp3",
@@ -693,17 +561,6 @@
   "bytes": 2265088
  },
  {
-  "id": "cyl-7061",
-  "page": "chamber",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/7000/7061/cusb-cyl7061d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990028879170203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-7061.mp3",
-  "sha256": "ef629f2aadd677b13b3c90ad421dd756553509cb775fe63cb369346b29b5c155",
-  "bytes": 4202496
- },
- {
   "id": "cyl-7353",
   "page": "encores",
   "url": "https://cylinders.s3-us-west-2.amazonaws.com/7000/7353/cusb-cyl7353d.mp3",
@@ -713,17 +570,6 @@
   "original": "cyl-7353.mp3",
   "sha256": "67cfa74d3e100a28b6a720d0ce1404d0d465e28e3d72ba66d63522d4764480aa",
   "bytes": 3641994
- },
- {
-  "id": "cyl-7635",
-  "page": "bach-beethoven-brahms",
-  "url": "https://cylinders.s3-us-west-2.amazonaws.com/7000/7635/cusb-cyl7635d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990029995950203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "copy": true,
-  "original": "cyl-7635.mp3",
-  "sha256": "9a5a81cf8722b48f2a2de39e8a56557dd739269ff278e41c2e395a9bf9eb5e41",
-  "bytes": 4041145
  },
  {
   "id": "cyl-7774",
@@ -814,28 +660,6 @@
   "bytes": 2606291
  },
  {
-  "id": "ed-2394a",
-  "page": "salon",
-  "url": "https://adp-assets.library.ucsb.edu/cusb_ed_82043_01_2394_0a/cusb_ed_82043_01_2394_0ad.mp3",
-  "record": "https://adp.library.ucsb.edu/index.php/matrix/detail/2000162194",
-  "license": "Not copied: played from the source (no license stated for the transfer)",
-  "copy": false,
-  "original": "ed-2394a.mp3",
-  "sha256": "e7223ed37c69b62d8d68090be8f420b53d5b4109aa668d2cea1230f004abf621",
-  "bytes": 10538953
- },
- {
-  "id": "ed-3762b",
-  "page": "salon",
-  "url": "https://adp-assets.library.ucsb.edu/cusb_ed_82043_01_3762_0b/cusb_ed_82043_01_3762_0bd.mp3",
-  "record": "https://adp.library.ucsb.edu/index.php/matrix/detail/2000151380",
-  "license": "Not copied: played from the source (no license stated for the transfer)",
-  "copy": false,
-  "original": "ed-3762b.mp3",
-  "sha256": "0107e30eb5ca54637c4424f5fede1bbb2c116c599cbf863ce004159b39bcf853",
-  "bytes": 9678793
- },
- {
   "id": "ed-4521a",
   "page": "salon",
   "url": "https://archive.org/download/edison-50998_01_4521/cusb_ed_50998_01_4521_0a.mp3",
@@ -845,50 +669,6 @@
   "original": "ed-4521a.mp3",
   "sha256": "7814cce4bb24c679a05a01f1dcc74b600a36834bd96d773667dba8c9766621de",
   "bytes": 3984132
- },
- {
-  "id": "ed-5747a",
-  "page": "encores",
-  "url": "https://adp-assets.library.ucsb.edu/cusb_ed_82135_01_5747_0a/cusb_ed_82135_01_5747_0ad.mp3",
-  "record": "https://adp.library.ucsb.edu/index.php/matrix/detail/2000152951",
-  "license": "Not copied: played from the source (no license stated for the transfer)",
-  "copy": false,
-  "original": "ed-5747a.mp3",
-  "sha256": "3c1398c81b4462b8cacca96f766e6b40e0c9201c414df535aa9e20e4c9a78b0c",
-  "bytes": 7757833
- },
- {
-  "id": "ed-5747b",
-  "page": "encores",
-  "url": "https://adp-assets.library.ucsb.edu/cusb_ed_82135_01_5747_0b/cusb_ed_82135_01_5747_0bd.mp3",
-  "record": "https://adp.library.ucsb.edu/index.php/matrix/detail/2000152951",
-  "license": "Not copied: played from the source (no license stated for the transfer)",
-  "copy": false,
-  "original": "ed-5747b.mp3",
-  "sha256": "025832c64e5e9d8bfc190f04defc30295588b5a0b0c2ec79f88a157c57cdddba",
-  "bytes": 7761673
- },
- {
-  "id": "ed-5747h",
-  "page": "encores",
-  "url": "https://adp-assets.library.ucsb.edu/cusb_ed_82135_01_5747_0h/cusb_ed_82135_01_5747_0hd.mp3",
-  "record": "https://adp.library.ucsb.edu/index.php/matrix/detail/2000152951",
-  "license": "Not copied: played from the source (no license stated for the transfer)",
-  "copy": false,
-  "original": "ed-5747h.mp3",
-  "sha256": "6b88cbc150d8db0f1b19ebdd5e33177303b597c7dd2ff1e3af16611297f0d3d1",
-  "bytes": 8001673
- },
- {
-  "id": "ed-5748b",
-  "page": "salon",
-  "url": "https://adp-assets.library.ucsb.edu/cusb_ed_82135_01_5748_0b/cusb_ed_82135_01_5748_0bd.mp3",
-  "record": "https://adp.library.ucsb.edu/index.php/matrix/detail/2000152952",
-  "license": "Not copied: played from the source (no license stated for the transfer)",
-  "copy": false,
-  "original": "ed-5748b.mp3",
-  "sha256": "95461356e4f7ab07b6e417a3b68adfb2a292ddc17b66ced9bb6e43acbe5bdb8e",
-  "bytes": 6685513
  },
  {
   "id": "ed-5748h",
@@ -902,17 +682,6 @@
   "bytes": 6780553
  },
  {
-  "id": "ed-6289a",
-  "page": "bach-beethoven-brahms",
-  "url": "https://adp-assets.library.ucsb.edu/cusb_ed_80419_01_6289_0a/cusb_ed_80419_01_6289_0ad.mp3",
-  "record": "https://adp.library.ucsb.edu/index.php/matrix/detail/2000153411",
-  "license": "Not copied: played from the source (no license stated for the transfer)",
-  "copy": false,
-  "original": "ed-6289a.mp3",
-  "sha256": "905015d89007bae446153f58159c5dd452318ddcdc272ae8a15ef45dce51e7e2",
-  "bytes": 10343113
- },
- {
   "id": "garden-1904-cheveux",
   "page": "creators-and-composers",
   "url": "https://archive.org/download/78_meslongscheveux_010_14/Meslongscheveux%20-%20Mary%20Garden%20-%20Claude%20Debussy%20-%20Claude%20Debussy.mp3",
@@ -922,17 +691,6 @@
   "original": "garden-1904-cheveux.mp3",
   "sha256": "28743f28853be4d26b841d65348cd3d85a46c3f81baaa6d689ccf3459d4ca11a",
   "bytes": 1537588
- },
- {
-  "id": "garden-1904-pleure",
-  "page": "creators-and-composers",
-  "url": "https://archive.org/download/78_ilpleuredansmacouer_318_15/Ilpleuredansmacouer%20-%20Mary%20Garden%20-%20Debussy%20-%20Debussy.mp3",
-  "record": "https://archive.org/details/78_ilpleuredansmacouer_318_15",
-  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
-  "copy": true,
-  "original": "garden-1904-pleure.mp3",
-  "sha256": "ce9a361192bc56424a55ac3bf69d089f2f283674cbdcf7f44dad22545fbb0b86",
-  "bytes": 1854171
  },
  {
   "id": "grieg-1903",
@@ -1012,37 +770,26 @@
   "bytes": 4415154
  },
  {
-  "id": "loc-119910",
-  "page": "salon",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_2923_01_b1363_01/dlc_victor_2923_01_b1363_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-119910/",
+  "id": "loc-122482",
+  "page": "chamber",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64001_01_b3078_01/ucsb_victor_64001_01_b3078_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-122482/",
   "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
   "copy": true,
-  "original": "loc-119910.mp3",
-  "sha256": "ec2ddc855ce1aee71dcacfea9767cb6305bb8b5206c7fc4088388e86ec8f4984",
-  "bytes": 1029452
+  "original": "loc-122482.mp3",
+  "sha256": "a4051c78808c46c0a8789aacdcdbf35cf7478751785f4c19dfb5b4cdd7e1d5ac",
+  "bytes": 2331628
  },
  {
-  "id": "loc-121064",
-  "page": "salon",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_4358_01_b2131_01/dlc_victor_4358_01_b2131_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-121064/",
+  "id": "loc-123756",
+  "page": "bach-beethoven-brahms",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_81085_01_b3826_01/dlc_victor_81085_01_b3826_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-123756/",
   "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
   "copy": true,
-  "original": "loc-121064.mp3",
-  "sha256": "f023338c3c617a4f41b130b6d4bec48fe2032c37c1e47641f09b8aa58bff1ab7",
-  "bytes": 5221401
- },
- {
-  "id": "loc-122280",
-  "page": "salon",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_35140_01_c2974_01/dlc_victor_35140_01_c2974_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-122280/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "copy": true,
-  "original": "loc-122280.mp3",
-  "sha256": "321c88c83c0d3a4fbaced6972cc35f6122393804298da6456808227a1559eaee",
-  "bytes": 4249441
+  "original": "loc-123756.mp3",
+  "sha256": "d50b41415f3b5b31e041e687c8333cac9cc7b2963da3b79b7bafe5ec0d4aabc6",
+  "bytes": 1723271
  },
  {
   "id": "loc-126569",
@@ -1054,17 +801,6 @@
   "original": "loc-126569.mp3",
   "sha256": "11e09011829a7c844864d663b0f36d3ce3a9e896c39faab4ead083dee778891d",
   "bytes": 2836523
- },
- {
-  "id": "loc-127615",
-  "page": "salon",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_74135_01_c7098_01/dlc_victor_74135_01_c7098_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-127615/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "copy": true,
-  "original": "loc-127615.mp3",
-  "sha256": "72055436c42cf02c829662634bae21d81d108cb93d80d2ac1d726ea15b6c5f0b",
-  "bytes": 3948092
  },
  {
   "id": "loc-127735",
@@ -1089,6 +825,17 @@
   "bytes": 3454876
  },
  {
+  "id": "loc-128856",
+  "page": "symphonies-and-overtures",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_31800_01_c8865_02/dlc_victor_31800_01_c8865_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-128856/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-128856.mp3",
+  "sha256": "311150c740f99d8e65b045855f6381f67d8d7031afdddd7860f3ac5ba51ac505",
+  "bytes": 4824970
+ },
+ {
   "id": "loc-128861",
   "page": "bach-beethoven-brahms",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35181_01_c8870_02/ucsb_victor_35181_01_c8870_02.mp3",
@@ -1100,6 +847,17 @@
   "bytes": 3587595
  },
  {
+  "id": "loc-129555",
+  "page": "chamber",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_70029_01_c9607_05/ucsb_victor_70029_01_c9607_05.mp3",
+  "record": "https://www.loc.gov/item/jukebox-129555/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-129555.mp3",
+  "sha256": "f142b52e406da7e21fac92964c11c528fff29ad789357da4bea6ea3f8a2678a8",
+  "bytes": 3615598
+ },
+ {
   "id": "loc-130233",
   "page": "bach-beethoven-brahms",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_35426_01_c10205_03/dlc_victor_35426_01_c10205_03.mp3",
@@ -1109,6 +867,17 @@
   "original": "loc-130233.mp3",
   "sha256": "0db270fa54a9d69d7ae98e4f2c504611ac777722ead77d585a153b13db64d146",
   "bytes": 4081418
+ },
+ {
+  "id": "loc-13039",
+  "page": "chamber",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_45066_01_b15910_02/ucsb_victor_45066_01_b15910_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-13039/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-13039.mp3",
+  "sha256": "29368ea53406e6c6a0d5a3d76256c88b0f72825abbf2c98e1d1496e07a2f5be2",
+  "bytes": 3176323
  },
  {
   "id": "loc-130455",
@@ -1133,17 +902,6 @@
   "bytes": 2941012
  },
  {
-  "id": "loc-130915",
-  "page": "salon",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_45186_01_b11093_06/ucsb_victor_45186_01_b11093_06.mp3",
-  "record": "https://www.loc.gov/item/jukebox-130915/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "copy": true,
-  "original": "loc-130915.mp3",
-  "sha256": "8429b88aa218faf8e9252d0aab84b2317a028a7599578bcf6e348fdf9c313e1a",
-  "bytes": 2260993
- },
- {
   "id": "loc-130977",
   "page": "encores",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64265_01_b11147_02/ucsb_victor_64265_01_b11147_02.mp3",
@@ -1164,6 +922,17 @@
   "original": "loc-131063.mp3",
   "sha256": "f35c0b87ea80eaf141b6c9e89b20bcf327e235e2522312efceafa61f7788d12e",
   "bytes": 2636320
+ },
+ {
+  "id": "loc-131456",
+  "page": "creators-and-composers",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64297_01_b11516_01/ucsb_victor_64297_01_b11516_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-131456/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-131456.mp3",
+  "sha256": "1667d59af42bc245a3a6301dbdae696fdbc394899720c60ac291c438c536769f",
+  "bytes": 1527056
  },
  {
   "id": "loc-132182",
@@ -1210,6 +979,28 @@
   "bytes": 4014332
  },
  {
+  "id": "loc-132509",
+  "page": "symphonies-and-overtures",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35275_01_c12732_01/ucsb_victor_35275_01_c12732_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-132509/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-132509.mp3",
+  "sha256": "33f858c005d86e976a6203f58a0acebb5a455847576401db3b5a97e537cd7d50",
+  "bytes": 3009558
+ },
+ {
+  "id": "loc-132894",
+  "page": "symphonies-and-overtures",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35430_01_c13677_02/ucsb_victor_35430_01_c13677_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-132894/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-132894.mp3",
+  "sha256": "2408016543295727d4d86ae7f9ffccecb3b51b10990b33b9f0169e2d28406915",
+  "bytes": 3542874
+ },
+ {
   "id": "loc-133224",
   "page": "bach-beethoven-brahms",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35320_01_c13206_01/ucsb_victor_35320_01_c13206_01.mp3",
@@ -1230,6 +1021,17 @@
   "original": "loc-133290.mp3",
   "sha256": "d452f944ec1a7f9b3f4c4ae5a5cb81948f4c951a3f857bf105c8f14df5ee4b33",
   "bytes": 4088527
+ },
+ {
+  "id": "loc-133355",
+  "page": "symphonies-and-overtures",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35314_01_c13321_06/ucsb_victor_35314_01_c13321_06.mp3",
+  "record": "https://www.loc.gov/item/jukebox-133355/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-133355.mp3",
+  "sha256": "ac7498a7a3555c98e6606ad244815ddc56d5d5acb05c8b09825403da974ed403",
+  "bytes": 3523647
  },
  {
   "id": "loc-133386",
@@ -1263,6 +1065,17 @@
   "original": "loc-134798.mp3",
   "sha256": "4b82d63647012b0b46b56b5549e4311fcc6b97695ccc5ea40a9d0d3d0071a12a",
   "bytes": 3979223
+ },
+ {
+  "id": "loc-135163",
+  "page": "bach-beethoven-brahms",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_45060_01_b14841_06/ucsb_victor_45060_01_b14841_06.mp3",
+  "record": "https://www.loc.gov/item/jukebox-135163/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-135163.mp3",
+  "sha256": "36f2b3fa713836c3835fb592ed0c9bcf209c0e138cad21b79a381003e99d110c",
+  "bytes": 2258903
  },
  {
   "id": "loc-17639",
@@ -1331,6 +1144,17 @@
   "bytes": 4887658
  },
  {
+  "id": "loc-187866",
+  "page": "bach-beethoven-brahms",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17973_01_b17116_01/dlc_victor_17973_01_b17116_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-187866/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-187866.mp3",
+  "sha256": "7639894a01be6f2504c5ee71f9aeae8ba279263fb9d1c8ca7e3d0b9e90a814ba",
+  "bytes": 2425050
+ },
+ {
   "id": "loc-201861",
   "page": "encores",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dgio_victor_3030_01_b3030_01/dgio_victor_3030_01_b3030_01.mp3",
@@ -1386,6 +1210,17 @@
   "bytes": 1319724
  },
  {
+  "id": "loc-225095",
+  "page": "creators-and-composers",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64314_01_b12730_01/ucsb_victor_64314_01_b12730_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-225095/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-225095.mp3",
+  "sha256": "1875814ac79081680fea08b9c2bcabd59971e100728d031bb113f3fc82b3416c",
+  "bytes": 1789535
+ },
+ {
   "id": "loc-25129",
   "page": "bach-beethoven-brahms",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35656_01_c20480_01/ucsb_victor_35656_01_c20480_01.mp3",
@@ -1395,6 +1230,17 @@
   "original": "loc-25129.mp3",
   "sha256": "317031a632273b47e545d569f9902ed529f1501cf1b2c3bdafe7b2fd826d8d52",
   "bytes": 3914857
+ },
+ {
+  "id": "loc-25132",
+  "page": "bach-beethoven-brahms",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35656_01_c20481_02/ucsb_victor_35656_01_c20481_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-25132/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-25132.mp3",
+  "sha256": "daffe0a51ed0ed72977dbc47891647e1437beb7c1a475e64ec714a5f66fd9432",
+  "bytes": 3076849
  },
  {
   "id": "loc-253665",
@@ -1408,6 +1254,39 @@
   "bytes": 3614142
  },
  {
+  "id": "loc-26702",
+  "page": "bach-beethoven-brahms",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35669_01_c21062_02/ucsb_victor_35669_01_c21062_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-26702/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-26702.mp3",
+  "sha256": "a4ef09aa4534e05a3e22dcd66fcd2a4d3f875b064ed19de18250df0fa6dd5079",
+  "bytes": 3998031
+ },
+ {
+  "id": "loc-26768",
+  "page": "bach-beethoven-brahms",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35669_01_c21083_04/ucsb_victor_35669_01_c21083_04.mp3",
+  "record": "https://www.loc.gov/item/jukebox-26768/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-26768.mp3",
+  "sha256": "c0ead136efd9d329943603c63981288a7df92b245d6b58b69a3ee63f0b8350ed",
+  "bytes": 4045261
+ },
+ {
+  "id": "loc-285277",
+  "page": "chamber",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64263_01_b11935_01/ucsb_victor_64263_01_b11935_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-285277/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-285277.mp3",
+  "sha256": "6de6d5835fbe0a5d91af69e098feb5bb568c45a0fe40b12ac6f8a5042c4321c9",
+  "bytes": 2465793
+ },
+ {
   "id": "loc-290619",
   "page": "salon",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_6100_01_c13186_03/dlc_victor_6100_01_c13186_03.mp3",
@@ -1417,6 +1296,17 @@
   "original": "loc-290619.mp3",
   "sha256": "728195e095cc35c0a831fa6c9c0fb0043163ac63558e32fec04145fb14f1b326",
   "bytes": 4231886
+ },
+ {
+  "id": "loc-297759",
+  "page": "symphonies-and-overtures",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_62636_01_9452b_01/dlc_victor_62636_01_9452b_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-297759/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-297759.mp3",
+  "sha256": "0b29184c36877a9d46c08a3f93a79f92fd6871b8a30cdc5d7950e85b2b9deca5",
+  "bytes": 2750635
  },
  {
   "id": "loc-35545",
@@ -1430,6 +1320,17 @@
   "bytes": 3913795
  },
  {
+  "id": "loc-422188",
+  "page": "bach-beethoven-brahms",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_87099_01_b11530_00/ucsb_victor_87099_01_b11530_00.mp3",
+  "record": "https://www.loc.gov/item/jukebox-422188/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-422188.mp3",
+  "sha256": "5df80236173396dcad174cd40af1a7bcbae6190bc96b6bdcc09eb1ead140175d",
+  "bytes": 2317835
+ },
+ {
   "id": "loc-422497",
   "page": "encores",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_4846_01_b3490_00/dlc_victor_4846_01_b3490_00.mp3",
@@ -1439,6 +1340,17 @@
   "original": "loc-422497.mp3",
   "sha256": "21194b4ce98151505057d38b6e98974b3288eb808a310e07931ce793bc9ce248",
   "bytes": 1270612
+ },
+ {
+  "id": "loc-42982",
+  "page": "bach-beethoven-brahms",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18840_01_b25783_01/dlc_victor_18840_01_b25783_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-42982/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-42982.mp3",
+  "sha256": "768043a9ef946007f840c1c29160d4382dd53ae730a558d3667c3ec4a1ecea2e",
+  "bytes": 3319060
  },
  {
   "id": "loc-5543",
@@ -1463,6 +1375,39 @@
   "bytes": 2483765
  },
  {
+  "id": "loc-62404",
+  "page": "symphonies-and-overtures",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18951_01_b26510_03/dlc_victor_18951_01_b26510_03.mp3",
+  "record": "https://www.loc.gov/item/jukebox-62404/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-62404.mp3",
+  "sha256": "2b08aaff20e05e155e3ed8218a64456eff662977b298e764d46ade0220270a46",
+  "bytes": 3231711
+ },
+ {
+  "id": "loc-62406",
+  "page": "symphonies-and-overtures",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18951_01_b26511_02/dlc_victor_18951_01_b26511_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-62406/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-62406.mp3",
+  "sha256": "dfff812104516d157b8f6fc2c63f3093bc03787edd736b83c5876c90d7fe3222",
+  "bytes": 3244250
+ },
+ {
+  "id": "loc-64444",
+  "page": "chamber",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_1024_01_b27037_01/ucsb_victor_1024_01_b27037_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-64444/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-64444.mp3",
+  "sha256": "225b5a3bab2b817c1b36c98d66be16e3065087eb926c10db560014933e5d66df",
+  "bytes": 1910743
+ },
+ {
   "id": "loc-646900",
   "page": "salon",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a1178_01_19847_01/ucsb_col_a1178_01_19847_01.mp3",
@@ -1483,17 +1428,6 @@
   "original": "loc-646922.mp3",
   "sha256": "cfd058b12c9e550fce629e9d00df3bd8a382b8b9112e5c3db063747d2c9b9160",
   "bytes": 4603446
- },
- {
-  "id": "loc-647050",
-  "page": "bach-beethoven-brahms",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a1199_01_19910_01/ucsb_col_a1199_01_19910_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-647050/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "copy": true,
-  "original": "loc-647050.mp3",
-  "sha256": "e9b73a42cd9b17dce37ea0c338f8d62118ac71bcc04f0df28aaaf404b269fb71",
-  "bytes": 5596517
  },
  {
   "id": "loc-648576",
@@ -1529,15 +1463,15 @@
   "bytes": 5375835
  },
  {
-  "id": "loc-715305",
-  "page": "salon",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_212_01_t212_10/ucsb_col_212_01_t212_10.mp3",
-  "record": "https://www.loc.gov/item/jukebox-715305/",
+  "id": "loc-668736",
+  "page": "bach-beethoven-brahms",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a3685_01_80487_03/ucsb_col_a3685_01_80487_03.mp3",
+  "record": "https://www.loc.gov/item/jukebox-668736/",
   "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
   "copy": true,
-  "original": "loc-715305.mp3",
-  "sha256": "450243abc6ffc04d630ddbd6614253eb8219b8ea9d185ff4f180b331178df328",
-  "bytes": 5857324
+  "original": "loc-668736.mp3",
+  "sha256": "bd3d9bf76f81e213ebe39edd5cff2cfb79be81764a46c3c4c8b76507f5a45db2",
+  "bytes": 6210917
  },
  {
   "id": "loc-71768",
@@ -1582,17 +1516,6 @@
   "original": "loc-750529.mp3",
   "sha256": "e829be55ed5e4330edcbc0fc70e6ededc2bb1e6ea05c9223195a6915a6ac5f38",
   "bytes": 6210917
- },
- {
-  "id": "loc-750563",
-  "page": "encores",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a5431_01_36391_01/ucsb_col_a5431_01_36391_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-750563/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "copy": true,
-  "original": "loc-750563.mp3",
-  "sha256": "7e84b5087600b9ac08918f5218964a02ad1fe65527818281e173445a5151b671",
-  "bytes": 7666430
  },
  {
   "id": "loc-750565",
@@ -1650,6 +1573,28 @@
   "bytes": 7041999
  },
  {
+  "id": "loc-751483",
+  "page": "symphonies-and-overtures",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a5806_01_48534_07/ucsb_col_a5806_01_48534_07.mp3",
+  "record": "https://www.loc.gov/item/jukebox-751483/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-751483.mp3",
+  "sha256": "fd025182072ce769995f376072d9be15e32ecbc80d32cfc1d045454bab6b56e7",
+  "bytes": 7416490
+ },
+ {
+  "id": "loc-762548",
+  "page": "symphonies-and-overtures",
+  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a5267_01_30624_02/ucsb_col_a5267_01_30624_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-762548/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "copy": true,
+  "original": "loc-762548.mp3",
+  "sha256": "e7bca26511bcc3eb5ced11711d4eed39a5fe41e1b2f97ec79e501a07d9adb16a",
+  "bytes": 7876067
+ },
+ {
   "id": "loc-762562",
   "page": "salon",
   "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a5268_01_30632_01/ucsb_col_a5268_01_30632_01.mp3",
@@ -1659,17 +1604,6 @@
   "original": "loc-762562.mp3",
   "sha256": "008ee07110eb4276613f303b082812aac41c4e6620b4d725b1a6f365e05a02c6",
   "bytes": 8197895
- },
- {
-  "id": "loc-763205",
-  "page": "opera",
-  "url": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a5396_01_30992_01/ucsb_col_a5396_01_30992_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-763205/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "copy": true,
-  "original": "loc-763205.mp3",
-  "sha256": "7849a23d5f3e72ad983a4886e8fe2914222cd24cf4e75bbac49938edb9d01355",
-  "bytes": 7639502
  },
  {
   "id": "loc-817669",
@@ -1846,17 +1780,6 @@
   "original": "tamagno-1903.ogg",
   "sha256": "7b3239614e72586ad665919590f6e191230caf3f80b6dc5b038fcafda7ba2a27",
   "bytes": 1320276
- },
- {
-  "id": "wendling-beethoven",
-  "page": "chamber",
-  "url": "https://archive.org/download/grammophon-65502-beethoven-quartet-in-a-op18-no5-iii-wendling-quartet/Grammophon%2065502%20Beethoven%20Quartet%20in%20A%20Op18%20No5%20%28iii%29%20Wendling%20Quartet.mp3",
-  "record": "https://archive.org/details/grammophon-65502-beethoven-quartet-in-a-op18-no5-iii-wendling-quartet",
-  "license": "Not copied: played from the source (no license stated for the transfer)",
-  "copy": false,
-  "original": "wendling-beethoven.mp3",
-  "sha256": "e68173a2758c556a2af38e7e3da6245faec42fd10abefc06eacc4b8998be8ad6",
-  "bytes": 5949569
  },
  {
   "id": "wendling-haydn",

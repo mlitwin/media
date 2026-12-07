@@ -1296,6 +1296,36 @@
   "bytes": 2171528
  },
  {
+  "id": "loc-122482",
+  "file": "loc-122482.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64001_01_b3078_01/ucsb_victor_64001_01_b3078_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-122482/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "a4051c78808c46c0a8789aacdcdbf35cf7478751785f4c19dfb5b4cdd7e1d5ac",
+  "processing": "mono, +3.3 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -26.32,
+  "input_true_peak": -4.88,
+  "gain_db": 3.32,
+  "limited_db": 0.44,
+  "output_lufs_est": -23.0,
+  "bytes": 1191882
+ },
+ {
+  "id": "loc-123756",
+  "file": "loc-123756.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_81085_01_b3826_01/dlc_victor_81085_01_b3826_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-123756/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "d50b41415f3b5b31e041e687c8333cac9cc7b2963da3b79b7bafe5ec0d4aabc6",
+  "processing": "mono, -5.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -17.34,
+  "input_true_peak": 0.68,
+  "gain_db": -5.66,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 881128
+ },
+ {
   "id": "loc-126569",
   "file": "loc-126569.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64093_01_b6315_01/ucsb_victor_64093_01_b6315_01.mp3",
@@ -1356,6 +1386,21 @@
   "bytes": 1765629
  },
  {
+  "id": "loc-128856",
+  "file": "loc-128856.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_31800_01_c8865_02/dlc_victor_31800_01_c8865_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-128856/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "311150c740f99d8e65b045855f6381f67d8d7031afdddd7860f3ac5ba51ac505",
+  "processing": "mono, -3.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -19.24,
+  "input_true_peak": 1.93,
+  "gain_db": -3.76,
+  "limited_db": 0.17,
+  "output_lufs_est": -23.0,
+  "bytes": 2465466
+ },
+ {
   "id": "loc-128861",
   "file": "loc-128861.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35181_01_c8870_02/ucsb_victor_35181_01_c8870_02.mp3",
@@ -1371,6 +1416,21 @@
   "bytes": 1833270
  },
  {
+  "id": "loc-129555",
+  "file": "loc-129555.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_70029_01_c9607_05/ucsb_victor_70029_01_c9607_05.mp3",
+  "record": "https://www.loc.gov/item/jukebox-129555/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "f142b52e406da7e21fac92964c11c528fff29ad789357da4bea6ea3f8a2678a8",
+  "processing": "mono, -7.6 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -15.43,
+  "input_true_peak": 2.55,
+  "gain_db": -7.57,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1847691
+ },
+ {
   "id": "loc-130233",
   "file": "loc-130233.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_35426_01_c10205_03/dlc_victor_35426_01_c10205_03.mp3",
@@ -1384,6 +1444,21 @@
   "limited_db": 4.51,
   "output_lufs_est": -23.0,
   "bytes": 2085574
+ },
+ {
+  "id": "loc-13039",
+  "file": "loc-13039.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_45066_01_b15910_02/ucsb_victor_45066_01_b15910_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-13039/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "29368ea53406e6c6a0d5a3d76256c88b0f72825abbf2c98e1d1496e07a2f5be2",
+  "processing": "mono, +1.1 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -24.1,
+  "input_true_peak": -4.54,
+  "gain_db": 1.1,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1623206
  },
  {
   "id": "loc-130455",
@@ -1461,6 +1536,21 @@
   "bytes": 1347485
  },
  {
+  "id": "loc-131456",
+  "file": "loc-131456.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64297_01_b11516_01/ucsb_victor_64297_01_b11516_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-131456/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "1667d59af42bc245a3a6301dbdae696fdbc394899720c60ac291c438c536769f",
+  "processing": "mono, -5.5 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -17.53,
+  "input_true_peak": 2.73,
+  "gain_db": -5.47,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 781036
+ },
+ {
   "id": "loc-132182",
   "file": "loc-132182.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_55030_01_c12451_02/ucsb_victor_55030_01_c12451_02.mp3",
@@ -1521,6 +1611,36 @@
   "bytes": 2051303
  },
  {
+  "id": "loc-132509",
+  "file": "loc-132509.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35275_01_c12732_01/ucsb_victor_35275_01_c12732_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-132509/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "33f858c005d86e976a6203f58a0acebb5a455847576401db3b5a97e537cd7d50",
+  "processing": "mono, +0.6 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -23.63,
+  "input_true_peak": -3.6,
+  "gain_db": 0.63,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1538193
+ },
+ {
+  "id": "loc-132894",
+  "file": "loc-132894.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35430_01_c13677_02/ucsb_victor_35430_01_c13677_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-132894/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "2408016543295727d4d86ae7f9ffccecb3b51b10990b33b9f0169e2d28406915",
+  "processing": "mono, -4.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -18.27,
+  "input_true_peak": -0.2,
+  "gain_db": -4.73,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1810498
+ },
+ {
   "id": "loc-133224",
   "file": "loc-133224.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35320_01_c13206_01/ucsb_victor_35320_01_c13206_01.mp3",
@@ -1549,6 +1669,21 @@
   "limited_db": 6.0,
   "output_lufs_est": -25.95,
   "bytes": 2089347
+ },
+ {
+  "id": "loc-133355",
+  "file": "loc-133355.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35314_01_c13321_06/ucsb_victor_35314_01_c13321_06.mp3",
+  "record": "https://www.loc.gov/item/jukebox-133355/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "ac7498a7a3555c98e6606ad244815ddc56d5d5acb05c8b09825403da974ed403",
+  "processing": "mono, +7.1 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -30.12,
+  "input_true_peak": -7.68,
+  "gain_db": 7.12,
+  "limited_db": 1.44,
+  "output_lufs_est": -23.0,
+  "bytes": 1800631
  },
  {
   "id": "loc-133386",
@@ -1594,6 +1729,21 @@
   "limited_db": 4.33,
   "output_lufs_est": -23.0,
   "bytes": 2033466
+ },
+ {
+  "id": "loc-135163",
+  "file": "loc-135163.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_45060_01_b14841_06/ucsb_victor_45060_01_b14841_06.mp3",
+  "record": "https://www.loc.gov/item/jukebox-135163/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "36f2b3fa713836c3835fb592ed0c9bcf209c0e138cad21b79a381003e99d110c",
+  "processing": "mono, +1.1 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -24.14,
+  "input_true_peak": -4.27,
+  "gain_db": 1.14,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1154689
  },
  {
   "id": "loc-17639",
@@ -1689,6 +1839,21 @@
   "bytes": 1249000
  },
  {
+  "id": "loc-187866",
+  "file": "loc-187866.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_17973_01_b17116_01/dlc_victor_17973_01_b17116_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-187866/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "7639894a01be6f2504c5ee71f9aeae8ba279263fb9d1c8ca7e3d0b9e90a814ba",
+  "processing": "mono, -4.6 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -18.37,
+  "input_true_peak": 3.49,
+  "gain_db": -4.63,
+  "limited_db": 0.86,
+  "output_lufs_est": -23.0,
+  "bytes": 1239604
+ },
+ {
   "id": "loc-201861",
   "file": "loc-201861.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dgio_victor_3030_01_b3030_01/dgio_victor_3030_01_b3030_01.mp3",
@@ -1764,6 +1929,21 @@
   "bytes": 1348898
  },
  {
+  "id": "loc-225095",
+  "file": "loc-225095.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64314_01_b12730_01/ucsb_victor_64314_01_b12730_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-225095/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "1875814ac79081680fea08b9c2bcabd59971e100728d031bb113f3fc82b3416c",
+  "processing": "mono, -6.9 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -16.11,
+  "input_true_peak": 2.52,
+  "gain_db": -6.89,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 915007
+ },
+ {
   "id": "loc-25129",
   "file": "loc-25129.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35656_01_c20480_01/ucsb_victor_35656_01_c20480_01.mp3",
@@ -1777,6 +1957,21 @@
   "limited_db": 6.0,
   "output_lufs_est": -23.29,
   "bytes": 2000638
+ },
+ {
+  "id": "loc-25132",
+  "file": "loc-25132.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35656_01_c20481_02/ucsb_victor_35656_01_c20481_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-25132/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "daffe0a51ed0ed72977dbc47891647e1437beb7c1a475e64ec714a5f66fd9432",
+  "processing": "mono, +0.0 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -23.0,
+  "input_true_peak": -4.81,
+  "gain_db": 0.0,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1572540
  },
  {
   "id": "loc-253665",
@@ -1794,6 +1989,51 @@
   "bytes": 1847022
  },
  {
+  "id": "loc-26702",
+  "file": "loc-26702.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35669_01_c21062_02/ucsb_victor_35669_01_c21062_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-26702/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "a4ef09aa4534e05a3e22dcd66fcd2a4d3f875b064ed19de18250df0fa6dd5079",
+  "processing": "mono, +2.3 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -25.28,
+  "input_true_peak": -6.5,
+  "gain_db": 2.28,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 2043144
+ },
+ {
+  "id": "loc-26768",
+  "file": "loc-26768.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_35669_01_c21083_04/ucsb_victor_35669_01_c21083_04.mp3",
+  "record": "https://www.loc.gov/item/jukebox-26768/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "c0ead136efd9d329943603c63981288a7df92b245d6b58b69a3ee63f0b8350ed",
+  "processing": "mono, -3.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -19.84,
+  "input_true_peak": -3.1,
+  "gain_db": -3.16,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 2067243
+ },
+ {
+  "id": "loc-285277",
+  "file": "loc-285277.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64263_01_b11935_01/ucsb_victor_64263_01_b11935_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-285277/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "6de6d5835fbe0a5d91af69e098feb5bb568c45a0fe40b12ac6f8a5042c4321c9",
+  "processing": "mono, -6.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -16.78,
+  "input_true_peak": 2.61,
+  "gain_db": -6.22,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1260385
+ },
+ {
   "id": "loc-290619",
   "file": "loc-290619.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_6100_01_c13186_03/dlc_victor_6100_01_c13186_03.mp3",
@@ -1807,6 +2047,21 @@
   "limited_db": 6.0,
   "output_lufs_est": -23.9,
   "bytes": 2162598
+ },
+ {
+  "id": "loc-297759",
+  "file": "loc-297759.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_62636_01_9452b_01/dlc_victor_62636_01_9452b_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-297759/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "0b29184c36877a9d46c08a3f93a79f92fd6871b8a30cdc5d7950e85b2b9deca5",
+  "processing": "mono, -0.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -22.27,
+  "input_true_peak": 2.61,
+  "gain_db": -0.73,
+  "limited_db": 3.88,
+  "output_lufs_est": -23.0,
+  "bytes": 1406018
  },
  {
   "id": "loc-35545",
@@ -1824,6 +2079,21 @@
   "bytes": 1999967
  },
  {
+  "id": "loc-422188",
+  "file": "loc-422188.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_87099_01_b11530_00/ucsb_victor_87099_01_b11530_00.mp3",
+  "record": "https://www.loc.gov/item/jukebox-422188/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "5df80236173396dcad174cd40af1a7bcbae6190bc96b6bdcc09eb1ead140175d",
+  "processing": "mono, -6.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -16.26,
+  "input_true_peak": -0.65,
+  "gain_db": -6.74,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1184861
+ },
+ {
   "id": "loc-422497",
   "file": "loc-422497.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_4846_01_b3490_00/dlc_victor_4846_01_b3490_00.mp3",
@@ -1837,6 +2107,21 @@
   "limited_db": 0,
   "output_lufs_est": -23.0,
   "bytes": 1298611
+ },
+ {
+  "id": "loc-42982",
+  "file": "loc-42982.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18840_01_b25783_01/dlc_victor_18840_01_b25783_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-42982/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "768043a9ef946007f840c1c29160d4382dd53ae730a558d3667c3ec4a1ecea2e",
+  "processing": "mono, -2.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -20.34,
+  "input_true_peak": 3.29,
+  "gain_db": -2.66,
+  "limited_db": 2.63,
+  "output_lufs_est": -23.0,
+  "bytes": 1696351
  },
  {
   "id": "loc-5543",
@@ -1867,6 +2152,51 @@
   "limited_db": 2.9,
   "output_lufs_est": -23.0,
   "bytes": 1269683
+ },
+ {
+  "id": "loc-62404",
+  "file": "loc-62404.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18951_01_b26510_03/dlc_victor_18951_01_b26510_03.mp3",
+  "record": "https://www.loc.gov/item/jukebox-62404/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "2b08aaff20e05e155e3ed8218a64456eff662977b298e764d46ade0220270a46",
+  "processing": "mono, -7.0 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -16.02,
+  "input_true_peak": 2.73,
+  "gain_db": -6.98,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1651572
+ },
+ {
+  "id": "loc-62406",
+  "file": "loc-62406.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_18951_01_b26511_02/dlc_victor_18951_01_b26511_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-62406/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "dfff812104516d157b8f6fc2c63f3093bc03787edd736b83c5876c90d7fe3222",
+  "processing": "mono, -9.6 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -13.4,
+  "input_true_peak": 2.76,
+  "gain_db": -9.6,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 1658024
+ },
+ {
+  "id": "loc-64444",
+  "file": "loc-64444.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_1024_01_b27037_01/ucsb_victor_1024_01_b27037_01.mp3",
+  "record": "https://www.loc.gov/item/jukebox-64444/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "225b5a3bab2b817c1b36c98d66be16e3065087eb926c10db560014933e5d66df",
+  "processing": "mono, -5.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -17.19,
+  "input_true_peak": 2.55,
+  "gain_db": -5.81,
+  "limited_db": 0,
+  "output_lufs_est": -23.0,
+  "bytes": 977058
  },
  {
   "id": "loc-646900",
@@ -1957,6 +2287,21 @@
   "limited_db": 6.0,
   "output_lufs_est": -23.48,
   "bytes": 1373861
+ },
+ {
+  "id": "loc-668736",
+  "file": "loc-668736.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a3685_01_80487_03/ucsb_col_a3685_01_80487_03.mp3",
+  "record": "https://www.loc.gov/item/jukebox-668736/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "bd3d9bf76f81e213ebe39edd5cff2cfb79be81764a46c3c4c8b76507f5a45db2",
+  "processing": "mono, +3.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -29.15,
+  "input_true_peak": 0.33,
+  "gain_db": 3.67,
+  "limited_db": 6.0,
+  "output_lufs_est": -25.48,
+  "bytes": 1586962
  },
  {
   "id": "loc-715305",
@@ -2122,6 +2467,36 @@
   "limited_db": 0,
   "output_lufs_est": -23.0,
   "bytes": 1799371
+ },
+ {
+  "id": "loc-751483",
+  "file": "loc-751483.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a5806_01_48534_07/ucsb_col_a5806_01_48534_07.mp3",
+  "record": "https://www.loc.gov/item/jukebox-751483/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "fd025182072ce769995f376072d9be15e32ecbc80d32cfc1d045454bab6b56e7",
+  "processing": "mono, -0.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -22.19,
+  "input_true_peak": -1.01,
+  "gain_db": -0.81,
+  "limited_db": 0.18,
+  "output_lufs_est": -23.0,
+  "bytes": 1894975
+ },
+ {
+  "id": "loc-762548",
+  "file": "loc-762548.m4a",
+  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a5267_01_30624_02/ucsb_col_a5267_01_30624_02.mp3",
+  "record": "https://www.loc.gov/item/jukebox-762548/",
+  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
+  "original_sha256": "e7bca26511bcc3eb5ced11711d4eed39a5fe41e1b2f97ec79e501a07d9adb16a",
+  "processing": "mono, +6.0 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
+  "input_lufs": -28.99,
+  "input_true_peak": -2.04,
+  "gain_db": 5.99,
+  "limited_db": 5.95,
+  "output_lufs_est": -23.0,
+  "bytes": 2012403
  },
  {
   "id": "loc-762562",

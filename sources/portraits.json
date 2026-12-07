@@ -425,5 +425,59 @@
   "name": "John J. McClellan",
   "link": "https://en.wikipedia.org/wiki/John_J._McClellan",
   "file": "John J. McClellan.jpg"
+ },
+ {
+  "id": "heifetz",
+  "name": "Jascha Heifetz",
+  "link": "https://en.wikipedia.org/wiki/Jascha_Heifetz",
+  "file": "Heifetz LOC 38890u.jpg"
+ },
+ {
+  "id": "pachmann",
+  "name": "Vladimir de Pachmann",
+  "link": "https://en.wikipedia.org/wiki/Vladimir_de_Pachmann",
+  "file": "Vladimir Pachmann 1848 - 1933.jpg"
+ },
+ {
+  "id": "grainger",
+  "name": "Percy Grainger",
+  "link": "https://en.wikipedia.org/wiki/Percy_Grainger",
+  "file": "Percy Grainger by Bain News Service.jpg"
+ },
+ {
+  "id": "schumann-heink",
+  "name": "Ernestine Schumann-Heink",
+  "link": "https://en.wikipedia.org/wiki/Ernestine_Schumann-Heink",
+  "file": "ErnestineSchumann-Heink.jpg"
+ },
+ {
+  "id": "gadski",
+  "name": "Johanna Gadski",
+  "link": "https://en.wikipedia.org/wiki/Johanna_Gadski",
+  "file": "Johanna Gadski.jpg"
+ },
+ {
+  "id": "harrison",
+  "name": "Beatrice Harrison",
+  "link": "https://en.wikipedia.org/wiki/Beatrice_Harrison",
+  "file": "Beatrice Harrison.jpg"
+ },
+ {
+  "id": "hollman",
+  "name": "Joseph Hollman",
+  "link": "https://en.wikipedia.org/wiki/Joseph_Hollman",
+  "file": "Joseph Hollman.jpg"
+ },
+ {
+  "id": "moskowitz",
+  "name": "Joseph Moskowitz",
+  "link": "https://en.wikipedia.org/wiki/Joseph_Moskowitz",
+  "file": "Joseph Moskowitz playing cimbalom.jpg",
+  "crop": [
+   0.4,
+   0.08,
+   0.42,
+   0.42
+  ]
  }
 ]

@@ -440,6 +440,27 @@
   ],
   "output": "forte.jpg"
  },
+ "gadski": {
+  "name": "Johanna Gadski",
+  "link": "https://en.wikipedia.org/wiki/Johanna_Gadski",
+  "file": "Johanna Gadski.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Johanna_Gadski.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.01849.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   201,
+   69,
+   314,
+   209
+  ],
+  "source_size": [
+   433,
+   573
+  ],
+  "output": "gadski.jpg"
+ },
  "garden": {
   "name": "Mary Garden",
   "link": "https://en.wikipedia.org/wiki/Mary_Garden",
@@ -502,6 +523,27 @@
    412
   ],
   "output": "godowsky.jpg"
+ },
+ "grainger": {
+  "name": "Percy Grainger",
+  "link": "https://en.wikipedia.org/wiki/Percy_Grainger",
+  "file": "Percy Grainger by Bain News Service.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Percy_Grainger_by_Bain_News_Service.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, restored by Adam Cuerden and MyCatIsAChonk",
+  "date": "between circa 1915date QS:P,+1915-00-00T00:00:00Z/9,P1480,Q5727902 and circa 1920date QS:P,+1920-00-00T00:00:00Z/9,P1480,Q5727902",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.29456.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   321,
+   133,
+   863,
+   812
+  ],
+  "source_size": [
+   1280,
+   1842
+  ],
+  "output": "grainger.jpg"
  },
  "grieg": {
   "name": "Edvard Grieg",
@@ -587,6 +629,48 @@
   ],
   "output": "hambourg.jpg"
  },
+ "harrison": {
+  "name": "Beatrice Harrison",
+  "link": "https://en.wikipedia.org/wiki/Beatrice_Harrison",
+  "file": "Beatrice Harrison.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Beatrice_Harrison.jpg",
+  "license": "Public domain",
+  "author": "George Grantham Bain Collection (Library of Congress)",
+  "date": "Unrecorded",
+  "credit": "This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID ggbain.23446.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.",
+  "crop": [
+   63,
+   12,
+   223,
+   212
+  ],
+  "source_size": [
+   280,
+   396
+  ],
+  "output": "harrison.jpg"
+ },
+ "heifetz": {
+  "name": "Jascha Heifetz",
+  "link": "https://en.wikipedia.org/wiki/Jascha_Heifetz",
+  "file": "Heifetz LOC 38890u.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Heifetz_LOC_38890u.jpg",
+  "license": "Public domain",
+  "author": "Bain News Service, publisher",
+  "date": "No date of photo recorded, but probably around 1940.",
+  "credit": "Library of Congress Catalog: https://lccn.loc.gov/2014719029 Image download: https://cdn.loc.gov/service/pnp/ggbain/38800/38890v.jpg Original url: https://www.loc.gov/pictures/item/2014719029/",
+  "crop": [
+   266,
+   88,
+   950,
+   943
+  ],
+  "source_size": [
+   1280,
+   2133
+  ],
+  "output": "heifetz.jpg"
+ },
  "heinemann": {
   "name": "Alexander Heinemann",
   "link": "https://en.wikipedia.org/wiki/Alexander_Heinemann",
@@ -649,6 +733,27 @@
    1706
   ],
   "output": "hofmann.jpg"
+ },
+ "hollman": {
+  "name": "Joseph Hollman",
+  "link": "https://en.wikipedia.org/wiki/Joseph_Hollman",
+  "file": "Joseph Hollman.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Hollman.jpg",
+  "license": "Public domain",
+  "author": "from the cover of Freund's weekly, Vol. 2, no. 1",
+  "date": "1893-04-08",
+  "credit": "https://digitalcollections.nypl.org/items/ceea6d20-2b60-0134-f73d-00505686a51c",
+  "crop": [
+   0,
+   0,
+   431,
+   538
+  ],
+  "source_size": [
+   431,
+   782
+  ],
+  "output": "hollman.jpg"
  },
  "kindler": {
   "name": "Hans Kindler",
@@ -881,6 +986,27 @@
   ],
   "output": "moreschi.jpg"
  },
+ "moskowitz": {
+  "name": "Joseph Moskowitz",
+  "link": "https://en.wikipedia.org/wiki/Joseph_Moskowitz",
+  "file": "Joseph Moskowitz playing cimbalom.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Joseph_Moskowitz_playing_cimbalom.jpg",
+  "license": "Public domain",
+  "author": "Unknown authorUnknown author",
+  "date": "1925-01-01",
+  "credit": "Scott Rosenthal personal collection",
+  "crop": [
+   512,
+   127,
+   1048,
+   797
+  ],
+  "source_size": [
+   1280,
+   1595
+  ],
+  "output": "moskowitz.jpg"
+ },
  "neitzel": {
   "name": "Otto Neitzel",
   "link": "https://en.wikipedia.org/wiki/Otto_Neitzel",
@@ -922,6 +1048,27 @@
    2011
   ],
   "output": "nikisch.jpg"
+ },
+ "pachmann": {
+  "name": "Vladimir de Pachmann",
+  "link": "https://en.wikipedia.org/wiki/Vladimir_de_Pachmann",
+  "file": "Vladimir Pachmann 1848 - 1933.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Pachmann_1848_-_1933.jpg",
+  "license": "Public domain",
+  "author": "Photograph by London Stereoscopic Company Ltd",
+  "date": "2013-03-23 10:47:31",
+  "credit": "Modern Musicians by J. Cuthbert Hadden (First published by T.N.Foulis in 1913) - September 1918 Foulis reprint",
+  "crop": [
+   0,
+   0,
+   1280,
+   1600
+  ],
+  "source_size": [
+   1280,
+   1723
+  ],
+  "output": "pachmann.jpg"
  },
  "paoli": {
   "name": "Antonio Paoli",
@@ -1132,6 +1279,27 @@
    1787
   ],
   "output": "salvi.jpg"
+ },
+ "schumann-heink": {
+  "name": "Ernestine Schumann-Heink",
+  "link": "https://en.wikipedia.org/wiki/Ernestine_Schumann-Heink",
+  "file": "ErnestineSchumann-Heink.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ErnestineSchumann-Heink.jpg",
+  "license": "Public domain",
+  "author": "Photographer not credited",
+  "date": "1909",
+  "credit": "Photo from 1909 book \"Heart Songs\". Scanned from original printing by Infrogmation (talk)",
+  "crop": [
+   139,
+   61,
+   306,
+   269
+  ],
+  "source_size": [
+   410,
+   574
+  ],
+  "output": "schumann-heink.jpg"
  },
  "slezak": {
   "name": "Leo Slezak",
