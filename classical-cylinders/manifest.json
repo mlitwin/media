@@ -33,21 +33,6 @@
   "bytes": 469791
  },
  {
-  "id": "caruso-1902",
-  "file": "caruso-1902.m4a",
-  "source": "https://archive.org/download/78_celesteaida_136_12/Celeste%20Aida%20-%20Enrico%20Caruso%20-%20Giuseppe%20Verdi%20-%20Salvatore%20Cottone.mp3",
-  "record": "https://archive.org/details/78_celesteaida_136_12",
-  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
-  "original_sha256": "e4c00a84b18289859b24db95f0a870a360cbc9761cbb956572e93db3674e8c3f",
-  "processing": "mono, -4.0 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -18.98,
-  "input_true_peak": 0.0,
-  "gain_db": -4.02,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 1291907
- },
- {
   "id": "caruso-leoncavallo-1904",
   "file": "caruso-leoncavallo-1904.m4a",
   "source": "https://archive.org/download/78_mattinata_137_04/Mattinata%20-%20Enrico%20Caruso%20-%20Ruggiero%20Leoncavallo%20-%20Ruggiero%20Leoncavallo.mp3",
@@ -121,36 +106,6 @@
   "limited_db": 6.0,
   "output_lufs_est": -24.69,
   "bytes": 1868467
- },
- {
-  "id": "cyl-0513",
-  "file": "cyl-0513.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/0000/0513/cusb-cyl0513d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025170110203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "b19fe57784f4b3f4c2238a52123911e77e7f3967f91b3162415ff8256d61a14c",
-  "processing": "mono, +0.7 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -23.74,
-  "input_true_peak": 1.03,
-  "gain_db": 0.74,
-  "limited_db": 3.77,
-  "output_lufs_est": -23.0,
-  "bytes": 2139240
- },
- {
-  "id": "cyl-0515",
-  "file": "cyl-0515.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/0000/0515/cusb-cyl0515d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025170100203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "3d0f5891c84380d2dd53b5284df85335566a668ff2152646215a0f56d7ca8ec0",
-  "processing": "mono, +1.1 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -24.08,
-  "input_true_peak": -1.62,
-  "gain_db": 1.08,
-  "limited_db": 1.46,
-  "output_lufs_est": -23.0,
-  "bytes": 1785970
  },
  {
   "id": "cyl-0592",
@@ -273,21 +228,6 @@
   "bytes": 2149311
  },
  {
-  "id": "cyl-1070",
-  "file": "cyl-1070.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1070/cusb-cyl1070d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025249910203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "0cf2dfce32365d6e45110298e9e8d03acb58d1cf64cd58bcebd06e6e314bf02f",
-  "processing": "mono, -0.1 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -22.88,
-  "input_true_peak": 1.0,
-  "gain_db": -0.12,
-  "limited_db": 2.88,
-  "output_lufs_est": -23.0,
-  "bytes": 2240181
- },
- {
   "id": "cyl-1089",
   "file": "cyl-1089.m4a",
   "source": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1089/cusb-cyl1089d.mp3",
@@ -301,21 +241,6 @@
   "limited_db": 0,
   "output_lufs_est": -23.0,
   "bytes": 2092585
- },
- {
-  "id": "cyl-11203",
-  "file": "cyl-11203.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/11000/11203/cusb-cyl11203d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990036522490203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "4add94244439e17ce60b6a381b5dab300f69fa6b67a2b5ef583f50ed01a5b211",
-  "processing": "mono, +2.9 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -25.87,
-  "input_true_peak": -0.04,
-  "gain_db": 2.87,
-  "limited_db": 4.83,
-  "output_lufs_est": -23.0,
-  "bytes": 2251104
  },
  {
   "id": "cyl-11206",
@@ -411,21 +336,6 @@
   "bytes": 1473369
  },
  {
-  "id": "cyl-15639",
-  "file": "cyl-15639.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/15000/15639/cusb-cyl15639d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025417560203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "bcf4ac205116e15005b4b35bb9ea9066d160c70c11250bb1975f0ecbf6482154",
-  "processing": "mono, -2.6 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -20.37,
-  "input_true_peak": -3.17,
-  "gain_db": -2.63,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 2224620
- },
- {
   "id": "cyl-1574",
   "file": "cyl-1574.m4a",
   "source": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1574/cusb-cyl1574d.mp3",
@@ -471,21 +381,6 @@
   "bytes": 2087485
  },
  {
-  "id": "cyl-1687",
-  "file": "cyl-1687.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1687/cusb-cyl1687d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025385920203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "fd57d855f7b7f0b09212ffec0400c6cf3dea6c9b4ac0990c592df5855006bd4f",
-  "processing": "mono, -2.6 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -20.44,
-  "input_true_peak": -0.07,
-  "gain_db": -2.56,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 2144180
- },
- {
   "id": "cyl-1710",
   "file": "cyl-1710.m4a",
   "source": "https://cylinders.s3-us-west-2.amazonaws.com/1000/1710/cusb-cyl1710d.mp3",
@@ -514,21 +409,6 @@
   "limited_db": 0,
   "output_lufs_est": -23.0,
   "bytes": 2045209
- },
- {
-  "id": "cyl-17365",
-  "file": "cyl-17365.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/17000/17365/cusb-cyl17365d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=9948102359803776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "35e2f9aa61b0dc36edc12f739ae3f4b7a76c41f32bdb85b26bad9d13fef8cdcc",
-  "processing": "mono, -6.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -16.23,
-  "input_true_peak": -1.5,
-  "gain_db": -6.77,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 1007571
  },
  {
   "id": "cyl-1744",
@@ -774,36 +654,6 @@
   "bytes": 1031420
  },
  {
-  "id": "cyl-3971",
-  "file": "cyl-3971.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/3000/3971/cusb-cyl3971d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025654690203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "b583fc814a845026c6105a811c874c59f384e59af1711e10eb332097d48ab1bc",
-  "processing": "mono, -4.1 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -18.9,
-  "input_true_peak": -0.46,
-  "gain_db": -4.1,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 1181950
- },
- {
-  "id": "cyl-4043",
-  "file": "cyl-4043.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/4000/4043/cusb-cyl4043d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990028007710203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "b29fd63cb64940ce09c0e9ba318dee721264df7dee2629919d5b22c8bb07c78d",
-  "processing": "mono, -5.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -17.21,
-  "input_true_peak": -0.23,
-  "gain_db": -5.79,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 2057820
- },
- {
   "id": "cyl-4437",
   "file": "cyl-4437.m4a",
   "source": "https://cylinders.s3-us-west-2.amazonaws.com/4000/4437/cusb-cyl4437d.mp3",
@@ -882,36 +732,6 @@
   "bytes": 1063832
  },
  {
-  "id": "cyl-6108",
-  "file": "cyl-6108.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/6000/6108/cusb-cyl6108d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990027531440203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "d4cb7ec04990c07cc0c94889df1562dc05f2da1322882323615190c5aa89c20a",
-  "processing": "mono, -4.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -18.79,
-  "input_true_peak": -0.5,
-  "gain_db": -4.21,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 2013654
- },
- {
-  "id": "cyl-6149",
-  "file": "cyl-6149.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/6000/6149/cusb-cyl6149d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990025098360203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "d1f32c28c5d4837dd3e1d95dcd48cbe44b125391b6da63f678c737ea08fa106d",
-  "processing": "mono, +0.3 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -23.29,
-  "input_true_peak": -0.25,
-  "gain_db": 0.29,
-  "limited_db": 2.04,
-  "output_lufs_est": -23.0,
-  "bytes": 2023285
- },
- {
   "id": "cyl-6480",
   "file": "cyl-6480.m4a",
   "source": "https://cylinders.s3-us-west-2.amazonaws.com/6000/6480/cusb-cyl6480d.mp3",
@@ -942,21 +762,6 @@
   "bytes": 1157975
  },
  {
-  "id": "cyl-7061",
-  "file": "cyl-7061.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/7000/7061/cusb-cyl7061d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990028879170203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "ef629f2aadd677b13b3c90ad421dd756553509cb775fe63cb369346b29b5c155",
-  "processing": "mono, -2.4 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -20.6,
-  "input_true_peak": 0.97,
-  "gain_db": -2.4,
-  "limited_db": 0.57,
-  "output_lufs_est": -23.0,
-  "bytes": 2147212
- },
- {
   "id": "cyl-7353",
   "file": "cyl-7353.m4a",
   "source": "https://cylinders.s3-us-west-2.amazonaws.com/7000/7353/cusb-cyl7353d.mp3",
@@ -970,21 +775,6 @@
   "limited_db": 0,
   "output_lufs_est": -23.0,
   "bytes": 1861335
- },
- {
-  "id": "cyl-7635",
-  "file": "cyl-7635.m4a",
-  "source": "https://cylinders.s3-us-west-2.amazonaws.com/7000/7635/cusb-cyl7635d.mp3",
-  "record": "https://cylinders.library.ucsb.edu/detail.php?query_type=mms_id&query=990029995950203776",
-  "license": "CC BY-NC 2.5 (UC Regents; UCSB Cylinder Audio Archive)",
-  "original_sha256": "9a5a81cf8722b48f2a2de39e8a56557dd739269ff278e41c2e395a9bf9eb5e41",
-  "processing": "mono, +3.0 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -25.97,
-  "input_true_peak": 0.06,
-  "gain_db": 2.97,
-  "limited_db": 5.03,
-  "output_lufs_est": -23.0,
-  "bytes": 2065504
  },
  {
   "id": "cyl-7774",
@@ -1122,21 +912,6 @@
   "bytes": 843680
  },
  {
-  "id": "garden-1904-pleure",
-  "file": "garden-1904-pleure.m4a",
-  "source": "https://archive.org/download/78_ilpleuredansmacouer_318_15/Ilpleuredansmacouer%20-%20Mary%20Garden%20-%20Debussy%20-%20Debussy.mp3",
-  "record": "https://archive.org/details/78_ilpleuredansmacouer_318_15",
-  "license": "Public domain (Internet Archive 78rpm collections; recorded 1925 or earlier)",
-  "original_sha256": "ce9a361192bc56424a55ac3bf69d089f2f283674cbdcf7f44dad22545fbb0b86",
-  "processing": "mono, -3.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -19.75,
-  "input_true_peak": 0.82,
-  "gain_db": -3.25,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 1083926
- },
- {
   "id": "grieg-1903",
   "file": "grieg-1903.m4a",
   "source": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Grieg%2Bplays%2BGrieg%2BWedding%2BDay%2B%281903%29.ogg",
@@ -1251,51 +1026,6 @@
   "speed_reason": "As loc-11983."
  },
  {
-  "id": "loc-119910",
-  "file": "loc-119910.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_2923_01_b1363_01/dlc_victor_2923_01_b1363_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-119910/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "ec2ddc855ce1aee71dcacfea9767cb6305bb8b5206c7fc4088388e86ec8f4984",
-  "processing": "mono, +6.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -31.43,
-  "input_true_peak": -2.77,
-  "gain_db": 6.77,
-  "limited_db": 6.0,
-  "output_lufs_est": -24.66,
-  "bytes": 1052289
- },
- {
-  "id": "loc-121064",
-  "file": "loc-121064.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_4358_01_b2131_01/dlc_victor_4358_01_b2131_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-121064/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "f023338c3c617a4f41b130b6d4bec48fe2032c37c1e47641f09b8aa58bff1ab7",
-  "processing": "mono, +7.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -30.2,
-  "input_true_peak": -3.57,
-  "gain_db": 7.2,
-  "limited_db": 5.63,
-  "output_lufs_est": -23.0,
-  "bytes": 1334477
- },
- {
-  "id": "loc-122280",
-  "file": "loc-122280.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_35140_01_c2974_01/dlc_victor_35140_01_c2974_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-122280/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "321c88c83c0d3a4fbaced6972cc35f6122393804298da6456808227a1559eaee",
-  "processing": "mono, +1.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -27.14,
-  "input_true_peak": 2.25,
-  "gain_db": 1.75,
-  "limited_db": 6.0,
-  "output_lufs_est": -25.39,
-  "bytes": 2171528
- },
- {
   "id": "loc-122482",
   "file": "loc-122482.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_64001_01_b3078_01/ucsb_victor_64001_01_b3078_01.mp3",
@@ -1339,21 +1069,6 @@
   "limited_db": 6.0,
   "output_lufs_est": -23.51,
   "bytes": 1449955
- },
- {
-  "id": "loc-127615",
-  "file": "loc-127615.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/dlc_victor_74135_01_c7098_01/dlc_victor_74135_01_c7098_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-127615/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "72055436c42cf02c829662634bae21d81d108cb93d80d2ac1d726ea15b6c5f0b",
-  "processing": "mono, +0.1 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -23.76,
-  "input_true_peak": 3.94,
-  "gain_db": 0.06,
-  "limited_db": 6.0,
-  "output_lufs_est": -23.7,
-  "bytes": 2017617
  },
  {
   "id": "loc-127735",
@@ -1489,21 +1204,6 @@
   "limited_db": 2.67,
   "output_lufs_est": -23.0,
   "bytes": 1503088
- },
- {
-  "id": "loc-130915",
-  "file": "loc-130915.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_45186_01_b11093_06/ucsb_victor_45186_01_b11093_06.mp3",
-  "record": "https://www.loc.gov/item/jukebox-130915/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "8429b88aa218faf8e9252d0aab84b2317a028a7599578bcf6e348fdf9c313e1a",
-  "processing": "mono, +1.2 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -24.18,
-  "input_true_peak": -5.25,
-  "gain_db": 1.18,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 1155828
  },
  {
   "id": "loc-130977",
@@ -2229,21 +1929,6 @@
   "bytes": 1176511
  },
  {
-  "id": "loc-647050",
-  "file": "loc-647050.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a1199_01_19910_01/ucsb_col_a1199_01_19910_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-647050/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "e9b73a42cd9b17dce37ea0c338f8d62118ac71bcc04f0df28aaaf404b269fb71",
-  "processing": "mono, +0.6 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -27.49,
-  "input_true_peak": 3.42,
-  "gain_db": 0.58,
-  "limited_db": 6.0,
-  "output_lufs_est": -26.91,
-  "bytes": 1430030
- },
- {
   "id": "loc-648576",
   "file": "loc-648576.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a1329_01_38751_02/ucsb_col_a1329_01_38751_02.mp3",
@@ -2304,21 +1989,6 @@
   "bytes": 1586962
  },
  {
-  "id": "loc-715305",
-  "file": "loc-715305.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_212_01_t212_10/ucsb_col_212_01_t212_10.mp3",
-  "record": "https://www.loc.gov/item/jukebox-715305/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "450243abc6ffc04d630ddbd6614253eb8219b8ea9d185ff4f180b331178df328",
-  "processing": "mono, -1.6 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -21.37,
-  "input_true_peak": 3.29,
-  "gain_db": -1.63,
-  "limited_db": 3.66,
-  "output_lufs_est": -23.0,
-  "bytes": 1496826
- },
- {
   "id": "loc-71768",
   "file": "loc-71768.m4a",
   "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_victor_19521_01_b31193_01/ucsb_victor_19521_01_b31193_01.mp3",
@@ -2377,21 +2047,6 @@
   "limited_db": 6.0,
   "output_lufs_est": -24.66,
   "bytes": 1586962
- },
- {
-  "id": "loc-750563",
-  "file": "loc-750563.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a5431_01_36391_01/ucsb_col_a5431_01_36391_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-750563/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "7e84b5087600b9ac08918f5218964a02ad1fe65527818281e173445a5151b671",
-  "processing": "mono, -1.8 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -21.22,
-  "input_true_peak": -0.96,
-  "gain_db": -1.78,
-  "limited_db": 0,
-  "output_lufs_est": -23.0,
-  "bytes": 1958843
  },
  {
   "id": "loc-750565",
@@ -2512,21 +2167,6 @@
   "limited_db": 6.0,
   "output_lufs_est": -27.03,
   "bytes": 2094569
- },
- {
-  "id": "loc-763205",
-  "file": "loc-763205.m4a",
-  "source": "https://tile.loc.gov/storage-services/service/mbrsrs/mbrsjukebox/ucsb_col_a5396_01_30992_01/ucsb_col_a5396_01_30992_01.mp3",
-  "record": "https://www.loc.gov/item/jukebox-763205/",
-  "license": "Public domain (Library of Congress National Jukebox, recorded 1925 or earlier)",
-  "original_sha256": "7849a23d5f3e72ad983a4886e8fe2914222cd24cf4e75bbac49938edb9d01355",
-  "processing": "mono, +4.3 dB to -23.0 LUFS, peaks limited at -2.0 dBFS, AAC 64k",
-  "input_lufs": -27.3,
-  "input_true_peak": -3.05,
-  "gain_db": 4.3,
-  "limited_db": 3.25,
-  "output_lufs_est": -23.0,
-  "bytes": 1952059
  },
  {
   "id": "loc-817669",
